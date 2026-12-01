@@ -58,6 +58,21 @@
 
   "images": {
     "_about": "Per article: 'hero' (exact 16:10 'box' for the lead story) and 'thumb' ('subject' = the car's bounding box; scripts/make-home-images.py frames it at every slot ratio: 16:10, 2:1 and 16:9, plus a large 16:9 'story' crop for the Latest Stories lead). Optional 'area' keeps baked-in headlines out; 'erase' paints headline text off a plain studio wall. Optional 'tall' (Latest Reviews only): a squarish photo with the whole car and space around it, plus 'subject', 'alt' and 'credit'; cut at 6:7 so it fills the card height on desktop.",
+    "reviews/2026-mahindra-xev-9s-review/": {
+      "thumb": {"src": "images/mahindra-xev-9s-review-hero.jpg", "subject": [0.29, 0.19, 0.985, 0.85], "area": [0, 0, 1, 0.92], "erase": [[0, 0.18, 0.305, 0.6]], "keep": [[0.3, 0.19, 0.985, 0.85]], "eraseAll": true, "alt": "White Mahindra XEV 9S electric SUV"}
+    },
+    "comparisons/mahindra-xev-9s-vs-xuv-7xo/": {
+      "thumb": {"src": "images/mahindra-xev-9s-vs-xuv-7xo.jpg", "subject": [0.02, 0.31, 0.99, 0.77], "area": [0, 0.31, 1, 0.92], "fill": true}
+    },
+    "guides/december-car-purchase-insured-value/": {
+      "thumb": {"src": "images/december-car-purchase-insured-value.jpg", "subject": [0.4, 0.11, 1.005, 0.75], "fill": true}
+    },
+    "news-lamborghini-temerario-spyder-explained.html": {
+      "thumb": {"src": "images/news-lamborghini-temerario-spyder-explained.jpg", "subject": [0.17, 0.32, 0.99, 0.86], "area": [0, 0, 1, 0.95], "erase": [[0, 0.07, 0.43, 0.46]], "keep": [[0.17, 0.5, 0.99, 0.86], [0.43, 0.32, 0.99, 0.86]], "eraseAll": true}
+    },
+    "news-tata-price-increase-december-2026.html": {
+      "thumb": {"src": "images/news-tata-price-increase-december-2026.jpg", "subject": [0.45, 0.07, 0.9, 0.43]}
+    },
     "reviews/2026-mahindra-thar-roxx-4x4-review/": {
       "thumb": { "src": "images/mahindra-thar-roxx-review-hero.jpg", "subject": [0.268, 0.24, 0.925, 0.86], "area": [0.25, 0, 1, 0.93] }
     },
