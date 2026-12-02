@@ -70,6 +70,9 @@
     "news-lamborghini-temerario-spyder-explained.html": {
       "thumb": {"src": "images/news-lamborghini-temerario-spyder-explained.jpg", "subject": [0.17, 0.32, 0.99, 0.86], "area": [0, 0, 1, 0.95], "erase": [[0, 0.07, 0.43, 0.46]], "keep": [[0.17, 0.5, 0.99, 0.86], [0.43, 0.32, 0.99, 0.86]], "eraseAll": true}
     },
+    "news-honda-alpha-global-debut.html": {
+      "thumb": {"src": "images/news-honda-alpha-global-debut.jpg", "subject": [0.29, 0.3, 0.9, 0.79], "area": [0, 0, 1, 0.94], "erase": [[0.02, 0.15, 0.38, 0.43]], "keep": [[0.29, 0.45, 0.9, 0.79], [0.42, 0.3, 0.9, 0.79]], "eraseAll": true}
+    },
     "news-tata-price-increase-december-2026.html": {
       "thumb": {"src": "images/news-tata-price-increase-december-2026.jpg", "subject": [0.45, 0.07, 0.9, 0.43]}
     },

@@ -4,553 +4,581 @@
   "w": 1200,
   "h": 675,
   "bg": "#7b7062",
-  "sig": "23a7b99255"
+  "sig": "f758db654c"
  },
  "articles/ev-claimed-vs-real-world-range/#thumb@16x10": {
   "file": "images/home/articles-ev-claimed-vs-real-world-range-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#7e7365",
-  "sig": "d1d964b8b8"
+  "sig": "d9ceda1e13"
  },
  "articles/ev-claimed-vs-real-world-range/#thumb@16x9": {
   "file": "images/home/articles-ev-claimed-vs-real-world-range-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#7b7062",
-  "sig": "b686db9cfe"
+  "sig": "9cf9d16d02"
  },
  "articles/ev-claimed-vs-real-world-range/#thumb@2x1": {
   "file": "images/home/articles-ev-claimed-vs-real-world-range-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#766c5e",
-  "sig": "9d2ce0a9cd"
+  "sig": "abfc794738"
  },
  "banner#comparisons/tata-sierra-ev-vs-mahindra-be-6/": {
   "file": "images/home/banner-comparisons-tata-sierra-ev-vs-mahindra-be-6.webp",
   "w": 1600,
   "h": 667,
   "bg": "#2c2623",
-  "sig": "6ff0d0f363"
+  "sig": "2dd54f8ca5"
  },
  "banner#news-denza-d9-z9-gt-india-launch.html": {
   "file": "images/home/banner-news-denza-d9-z9-gt-india-launch.webp",
   "w": 1400,
   "h": 467,
   "bg": "#311b0e",
-  "sig": "d2e1d99d92"
+  "sig": "19db9154c7"
  },
  "banner#news-hyundai-tucson-2027.html": {
   "file": "images/home/banner-news-hyundai-tucson-2027.webp",
   "w": 1400,
   "h": 467,
   "bg": "#2c1f1d",
-  "sig": "761f4fcfc3"
+  "sig": "85880238de"
  },
  "banner#news-tesla-roadster-reveal-2026.html": {
   "file": "images/home/banner-news-tesla-roadster-reveal-2026.webp",
   "w": 2000,
   "h": 447,
   "bg": "#361b24",
-  "sig": "06aae5b419"
+  "sig": "e14840947d"
  },
  "banner#reviews/2026-mahindra-thar-roxx-4x4-review/": {
   "file": "images/home/banner-reviews-2026-mahindra-thar-roxx-4x4-review.webp",
   "w": 1600,
   "h": 667,
   "bg": "#3f2f22",
-  "sig": "7f247d0658"
+  "sig": "fce0b92045"
  },
  "bthumb#comparisons/tata-sierra-ev-vs-mahindra-be-6/": {
   "file": "images/home/bthumb-comparisons-tata-sierra-ev-vs-mahindra-be-6-16x10.webp",
   "w": 760,
   "h": 475,
   "bg": "#38322e",
-  "sig": "2d52fd506c"
+  "sig": "720a213f0c"
  },
  "bthumb#news-denza-d9-z9-gt-india-launch.html": {
   "file": "images/home/bthumb-news-denza-d9-z9-gt-india-launch-16x9.webp",
   "w": 760,
   "h": 427,
   "bg": "#542f14",
-  "sig": "7850126542"
+  "sig": "f6e7443375"
  },
  "bthumb#news-hyundai-tucson-2027.html": {
   "file": "images/home/bthumb-news-hyundai-tucson-2027-16x9.webp",
   "w": 760,
   "h": 427,
   "bg": "#5b3a2d",
-  "sig": "aaa7dbf996"
+  "sig": "6adb7a807c"
  },
  "car:kia-seltos": {
   "file": "images/home/car-kia-seltos-16x9.webp",
   "w": 760,
   "h": 427,
   "bg": "#7d7369",
-  "sig": "0e7e970e8a"
+  "sig": "9c4e9a7077"
  },
  "car:kia-syros-ev": {
   "file": "images/home/car-kia-syros-ev-16x9.webp",
   "w": 759,
   "h": 427,
   "bg": "#968c80",
-  "sig": "82bf326651"
+  "sig": "65a59b1531"
  },
  "car:maruti-brezza": {
   "file": "images/home/car-maruti-brezza-16x9.webp",
   "w": 760,
   "h": 428,
   "bg": "#afa491",
-  "sig": "ebce2fa691"
+  "sig": "6cc614a079"
  },
  "car:skoda-kylaq": {
   "file": "images/home/car-skoda-kylaq-16x9.webp",
   "w": 760,
   "h": 428,
   "bg": "#505356",
-  "sig": "fe5328752e"
+  "sig": "c118323fc7"
  },
  "comparisons/2026-glanza-vs-baleno/#story": {
   "file": "images/home/comparisons-2026-glanza-vs-baleno-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#564839",
-  "sig": "79ae95969f"
+  "sig": "256c4249c5"
  },
  "comparisons/2026-glanza-vs-baleno/#thumb@16x10": {
   "file": "images/home/comparisons-2026-glanza-vs-baleno-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#56493c",
-  "sig": "73f2a91f06"
+  "sig": "be0098e6ba"
  },
  "comparisons/2026-glanza-vs-baleno/#thumb@16x9": {
   "file": "images/home/comparisons-2026-glanza-vs-baleno-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#564839",
-  "sig": "f76503f54c"
+  "sig": "a23ba59b2c"
  },
  "comparisons/2026-glanza-vs-baleno/#thumb@2x1": {
   "file": "images/home/comparisons-2026-glanza-vs-baleno-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#5a4b3a",
-  "sig": "7a4f47580c"
+  "sig": "db34cbc0a8"
  },
  "comparisons/brezza-cng-vs-xuv-3xo-cng/#story": {
   "file": "images/home/comparisons-brezza-cng-vs-xuv-3xo-cng-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#10262d",
-  "sig": "1d77a66d31"
+  "sig": "137ec0894c"
  },
  "comparisons/brezza-cng-vs-xuv-3xo-cng/#thumb@16x10": {
   "file": "images/home/comparisons-brezza-cng-vs-xuv-3xo-cng-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#162f36",
-  "sig": "18615c403a"
+  "sig": "1ebdecd19f"
  },
  "comparisons/brezza-cng-vs-xuv-3xo-cng/#thumb@16x9": {
   "file": "images/home/comparisons-brezza-cng-vs-xuv-3xo-cng-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#10262d",
-  "sig": "b0d4dde72b"
+  "sig": "f1c890738e"
  },
  "comparisons/brezza-cng-vs-xuv-3xo-cng/#thumb@2x1": {
   "file": "images/home/comparisons-brezza-cng-vs-xuv-3xo-cng-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#112830",
-  "sig": "3d0f127dfb"
+  "sig": "eabf433a1f"
  },
  "comparisons/mahindra-xev-9s-vs-xuv-7xo/#story": {
   "file": "images/home/comparisons-mahindra-xev-9s-vs-xuv-7xo-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#0a1c25",
-  "sig": "d9c463197c"
+  "sig": "d6498eed87"
  },
  "comparisons/mahindra-xev-9s-vs-xuv-7xo/#thumb@16x10": {
   "file": "images/home/comparisons-mahindra-xev-9s-vs-xuv-7xo-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#091c24",
-  "sig": "659e93bff0"
+  "sig": "5add64ddbb"
  },
  "comparisons/mahindra-xev-9s-vs-xuv-7xo/#thumb@16x9": {
   "file": "images/home/comparisons-mahindra-xev-9s-vs-xuv-7xo-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#0a1c25",
-  "sig": "40283793e7"
+  "sig": "3193918dec"
  },
  "comparisons/mahindra-xev-9s-vs-xuv-7xo/#thumb@2x1": {
   "file": "images/home/comparisons-mahindra-xev-9s-vs-xuv-7xo-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#0a1d25",
-  "sig": "52da44e5d1"
+  "sig": "a1ad018d06"
  },
  "comparisons/tata-sierra-ev-vs-mahindra-be-6/#story": {
   "file": "images/home/comparisons-tata-sierra-ev-vs-mahindra-be-6-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#38312d",
-  "sig": "4b2b5d72e3"
+  "sig": "051786ecfd"
  },
  "comparisons/tata-sierra-ev-vs-mahindra-be-6/#thumb@16x10": {
   "file": "images/home/comparisons-tata-sierra-ev-vs-mahindra-be-6-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#38322e",
-  "sig": "130cc104c4"
+  "sig": "036c944cf5"
  },
  "comparisons/tata-sierra-ev-vs-mahindra-be-6/#thumb@16x9": {
   "file": "images/home/comparisons-tata-sierra-ev-vs-mahindra-be-6-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#38312d",
-  "sig": "577ecd8894"
+  "sig": "90f6a25e24"
  },
  "comparisons/tata-sierra-ev-vs-mahindra-be-6/#thumb@2x1": {
   "file": "images/home/comparisons-tata-sierra-ev-vs-mahindra-be-6-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#38312d",
-  "sig": "12d4fb64e9"
+  "sig": "a22a6c9c19"
  },
  "culture#banner": {
   "file": "images/home/car-culture-banner.webp",
   "w": 1400,
   "h": 693,
   "bg": "#5f3d30",
-  "sig": "dfca627e21"
+  "sig": "55288bd342"
  },
  "guides/5-star-bharat-ncap-cars-under-10-lakh/#story": {
   "file": "images/home/guides-5-star-bharat-ncap-cars-under-10-lakh-story-16x9.webp",
   "w": 1060,
   "h": 597,
   "bg": "#495052",
-  "sig": "2a461f131e"
+  "sig": "1355ab3752"
  },
  "guides/5-star-bharat-ncap-cars-under-10-lakh/#thumb@16x10": {
   "file": "images/home/guides-5-star-bharat-ncap-cars-under-10-lakh-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#4b5052",
-  "sig": "1d6b8f9039"
+  "sig": "824ec1ffa1"
  },
  "guides/5-star-bharat-ncap-cars-under-10-lakh/#thumb@16x9": {
   "file": "images/home/guides-5-star-bharat-ncap-cars-under-10-lakh-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#495052",
-  "sig": "cd135f3b18"
+  "sig": "ee25805030"
  },
  "guides/5-star-bharat-ncap-cars-under-10-lakh/#thumb@2x1": {
   "file": "images/home/guides-5-star-bharat-ncap-cars-under-10-lakh-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#494f53",
-  "sig": "a0af1ebc56"
+  "sig": "afaa2643ce"
  },
  "guides/baas-vs-buying-ev-battery-break-even/#story": {
   "file": "images/home/guides-baas-vs-buying-ev-battery-break-even-story-16x9.webp",
   "w": 1132,
   "h": 637,
   "bg": "#847a70",
-  "sig": "1f5cd3e04a"
+  "sig": "df30a3747d"
  },
  "guides/baas-vs-buying-ev-battery-break-even/#thumb@16x10": {
   "file": "images/home/guides-baas-vs-buying-ev-battery-break-even-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#887e75",
-  "sig": "1d12877f93"
+  "sig": "d3deb23dfd"
  },
  "guides/baas-vs-buying-ev-battery-break-even/#thumb@16x9": {
   "file": "images/home/guides-baas-vs-buying-ev-battery-break-even-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#847a70",
-  "sig": "3285795bc1"
+  "sig": "e61efec56b"
  },
  "guides/baas-vs-buying-ev-battery-break-even/#thumb@2x1": {
   "file": "images/home/guides-baas-vs-buying-ev-battery-break-even-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#726963",
-  "sig": "b2bcc3a2c7"
+  "sig": "773155c16d"
  },
  "guides/brezza-petrol-vs-cng-break-even/#story": {
   "file": "images/home/guides-brezza-petrol-vs-cng-break-even-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#a59786",
-  "sig": "53825dd3b1"
+  "sig": "489e9eed3f"
  },
  "guides/brezza-petrol-vs-cng-break-even/#thumb@16x10": {
   "file": "images/home/guides-brezza-petrol-vs-cng-break-even-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#8f8870",
-  "sig": "0133178c78"
+  "sig": "20865a7c6c"
  },
  "guides/brezza-petrol-vs-cng-break-even/#thumb@16x9": {
   "file": "images/home/guides-brezza-petrol-vs-cng-break-even-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#a59786",
-  "sig": "a779c9f55e"
+  "sig": "2eeb62db00"
  },
  "guides/brezza-petrol-vs-cng-break-even/#thumb@2x1": {
   "file": "images/home/guides-brezza-petrol-vs-cng-break-even-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#ab9a8a",
-  "sig": "8a392e2d94"
+  "sig": "6075f0e68e"
  },
  "guides/december-car-purchase-insured-value/#story": {
   "file": "images/home/guides-december-car-purchase-insured-value-story-16x9.webp",
   "w": 1200,
   "h": 674,
   "bg": "#9f9b91",
-  "sig": "12c1f8a638"
+  "sig": "22b62b4c2a"
  },
  "guides/december-car-purchase-insured-value/#thumb@16x10": {
   "file": "images/home/guides-december-car-purchase-insured-value-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#9c9a92",
-  "sig": "e434bf0086"
+  "sig": "78ca78e745"
  },
  "guides/december-car-purchase-insured-value/#thumb@16x9": {
   "file": "images/home/guides-december-car-purchase-insured-value-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#9f9b91",
-  "sig": "d9c636d5c4"
+  "sig": "1e107dd3e0"
  },
  "guides/december-car-purchase-insured-value/#thumb@2x1": {
   "file": "images/home/guides-december-car-purchase-insured-value-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#918e84",
-  "sig": "655ef41ee7"
+  "sig": "0d96a5b59a"
  },
  "guides/festive-car-discounts-2026/#story": {
   "file": "images/home/guides-festive-car-discounts-2026-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#604739",
-  "sig": "255a19b03c"
+  "sig": "0ca9a27bbc"
  },
  "guides/festive-car-discounts-2026/#thumb@16x10": {
   "file": "images/home/guides-festive-car-discounts-2026-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#765946",
-  "sig": "32aa16359b"
+  "sig": "5488b97816"
  },
  "guides/festive-car-discounts-2026/#thumb@16x9": {
   "file": "images/home/guides-festive-car-discounts-2026-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#604739",
-  "sig": "5241d6f816"
+  "sig": "d02cc3ed4e"
  },
  "guides/festive-car-discounts-2026/#thumb@2x1": {
   "file": "images/home/guides-festive-car-discounts-2026-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#63483a",
-  "sig": "26c8f0a204"
+  "sig": "105b8f62e2"
  },
  "guides/innova-hycross-facelift-buy-now-or-wait/#story": {
   "file": "images/home/guides-innova-hycross-facelift-buy-now-or-wait-story-16x9.webp",
   "w": 952,
   "h": 535,
   "bg": "#06252d",
-  "sig": "b8059d4168"
+  "sig": "03ad04b438"
  },
  "guides/innova-hycross-facelift-buy-now-or-wait/#thumb@16x10": {
   "file": "images/home/guides-innova-hycross-facelift-buy-now-or-wait-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#072730",
-  "sig": "b5c63a1f98"
+  "sig": "d914fbf30a"
  },
  "guides/innova-hycross-facelift-buy-now-or-wait/#thumb@16x9": {
   "file": "images/home/guides-innova-hycross-facelift-buy-now-or-wait-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#06252d",
-  "sig": "b7f22062fc"
+  "sig": "8ae06ddda2"
  },
  "guides/innova-hycross-facelift-buy-now-or-wait/#thumb@2x1": {
   "file": "images/home/guides-innova-hycross-facelift-buy-now-or-wait-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#04222b",
-  "sig": "2868e922e9"
+  "sig": "3a4f658e66"
  },
  "news-aston-martin-valen.html#story": {
   "file": "images/home/news-aston-martin-valen-story-16x9.webp",
   "w": 857,
   "h": 482,
   "bg": "#764c48",
-  "sig": "658a1f0085"
+  "sig": "9c4a71d6fe"
  },
  "news-aston-martin-valen.html#thumb@16x10": {
   "file": "images/home/news-aston-martin-valen-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#704743",
-  "sig": "5a50d9fe64"
+  "sig": "7e115c1656"
  },
  "news-aston-martin-valen.html#thumb@16x9": {
   "file": "images/home/news-aston-martin-valen-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#764c48",
-  "sig": "a2b127965e"
+  "sig": "04afd6c73a"
  },
  "news-aston-martin-valen.html#thumb@2x1": {
   "file": "images/home/news-aston-martin-valen-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#7c524c",
-  "sig": "9b1852270b"
+  "sig": "1f6fa7db08"
  },
  "news-bmw-7-series-i7-facelift-india.html#story": {
   "file": "images/home/news-bmw-7-series-i7-facelift-india-story-16x9.webp",
   "w": 604,
   "h": 339,
   "bg": "#040404",
-  "sig": "163b6f4eb6"
+  "sig": "8b03ef5e12"
  },
  "news-bmw-7-series-i7-facelift-india.html#thumb@16x10": {
   "file": "images/home/news-bmw-7-series-i7-facelift-india-thumb-16x10.webp",
   "w": 556,
   "h": 347,
   "bg": "#040403",
-  "sig": "0636663e34"
+  "sig": "c7a77ada3b"
  },
  "news-bmw-7-series-i7-facelift-india.html#thumb@16x9": {
   "file": "images/home/news-bmw-7-series-i7-facelift-india-thumb-16x9.webp",
   "w": 560,
   "h": 314,
   "bg": "#040404",
-  "sig": "b67caef3c8"
+  "sig": "5d36c80600"
  },
  "news-bmw-7-series-i7-facelift-india.html#thumb@2x1": {
   "file": "images/home/news-bmw-7-series-i7-facelift-india-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#050504",
-  "sig": "779bc11007"
+  "sig": "01d1fab78e"
  },
  "news-denza-d9-z9-gt-india-launch.html#story": {
   "file": "images/home/news-denza-d9-z9-gt-india-launch-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#563924",
-  "sig": "8db7065970"
+  "sig": "f52c971cfb"
  },
  "news-denza-d9-z9-gt-india-launch.html#thumb@16x10": {
   "file": "images/home/news-denza-d9-z9-gt-india-launch-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#563924",
-  "sig": "2f166b9921"
+  "sig": "9ef18d6875"
  },
  "news-denza-d9-z9-gt-india-launch.html#thumb@16x9": {
   "file": "images/home/news-denza-d9-z9-gt-india-launch-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#563924",
-  "sig": "c0430da903"
+  "sig": "b383396641"
  },
  "news-denza-d9-z9-gt-india-launch.html#thumb@2x1": {
   "file": "images/home/news-denza-d9-z9-gt-india-launch-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#573a25",
-  "sig": "2c91a86118"
+  "sig": "b3052c7769"
  },
  "news-ford-fathom-ev-truck.html#story": {
   "file": "images/home/news-ford-fathom-ev-truck-story-16x9.webp",
   "w": 896,
   "h": 504,
   "bg": "#0b0c0e",
-  "sig": "6c4f651057"
+  "sig": "21a3e7e509"
  },
  "news-ford-fathom-ev-truck.html#thumb@16x10": {
   "file": "images/home/news-ford-fathom-ev-truck-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#0d0d0f",
-  "sig": "88826b99b6"
+  "sig": "1a396fb99b"
  },
  "news-ford-fathom-ev-truck.html#thumb@16x9": {
   "file": "images/home/news-ford-fathom-ev-truck-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#0b0c0e",
-  "sig": "74a791a16e"
+  "sig": "ac839d3875"
  },
  "news-ford-fathom-ev-truck.html#thumb@2x1": {
   "file": "images/home/news-ford-fathom-ev-truck-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#08090b",
-  "sig": "4faaf72bb7"
+  "sig": "5bd37ca946"
  },
  "news-genesis-gv90.html#story": {
   "file": "images/home/news-genesis-gv90-story-16x9.webp",
   "w": 627,
   "h": 352,
   "bg": "#b3a38f",
-  "sig": "1fe0fa4702"
+  "sig": "a8f3203080"
  },
  "news-genesis-gv90.html#thumb@16x10": {
   "file": "images/home/news-genesis-gv90-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#b4a491",
-  "sig": "b3faaaa124"
+  "sig": "afcc6de045"
  },
  "news-genesis-gv90.html#thumb@16x9": {
   "file": "images/home/news-genesis-gv90-thumb-16x9.webp",
   "w": 560,
   "h": 314,
   "bg": "#b3a38f",
-  "sig": "5fee7029fc"
+  "sig": "ec758b582f"
  },
  "news-genesis-gv90.html#thumb@2x1": {
   "file": "images/home/news-genesis-gv90-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#b1a08d",
-  "sig": "6f0703e66c"
+  "sig": "9d8e771baf"
+ },
+ "news-honda-alpha-global-debut.html#story": {
+  "file": "images/home/news-honda-alpha-global-debut-story-16x9.webp",
+  "w": 1134,
+  "h": 638,
+  "bg": "#4e3424",
+  "sig": "95630f9b57"
+ },
+ "news-honda-alpha-global-debut.html#thumb@16x10": {
+  "file": "images/home/news-honda-alpha-global-debut-thumb-16x10.webp",
+  "w": 560,
+  "h": 351,
+  "bg": "#4d3423",
+  "sig": "dc0fd88ee5"
+ },
+ "news-honda-alpha-global-debut.html#thumb@16x9": {
+  "file": "images/home/news-honda-alpha-global-debut-thumb-16x9.webp",
+  "w": 560,
+  "h": 315,
+  "bg": "#4e3424",
+  "sig": "fef4c2c6ed"
+ },
+ "news-honda-alpha-global-debut.html#thumb@2x1": {
+  "file": "images/home/news-honda-alpha-global-debut-thumb-2x1.webp",
+  "w": 560,
+  "h": 280,
+  "bg": "#503524",
+  "sig": "b8d2b7ef57"
  },
  "news-honda-november-2026-offers.html#story": {
   "file": "images/home/news-honda-november-2026-offers-story-16x9.webp",
   "w": 1072,
   "h": 603,
   "bg": "#19333b",
-  "sig": "19da80cf4a"
+  "sig": "cda9e81100"
  },
  "news-honda-november-2026-offers.html#thumb@16x10": {
   "file": "images/home/news-honda-november-2026-offers-thumb-16x10.webp",
   "w": 560,
   "h": 308,
   "bg": "#183139",
-  "sig": "c7826e60a2",
+  "sig": "5ed81de1c6",
   "contain": true
  },
  "news-honda-november-2026-offers.html#thumb@16x9": {
@@ -558,42 +586,42 @@
   "w": 560,
   "h": 315,
   "bg": "#19333b",
-  "sig": "2bee3a5153"
+  "sig": "9da09a6568"
  },
  "news-honda-november-2026-offers.html#thumb@2x1": {
   "file": "images/home/news-honda-november-2026-offers-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#142b33",
-  "sig": "d27d580fa4"
+  "sig": "55bfe37196"
  },
  "news-hyundai-tucson-2027.html#story": {
   "file": "images/home/news-hyundai-tucson-2027-story-16x9.webp",
   "w": 660,
   "h": 371,
   "bg": "#8a7d6c",
-  "sig": "e9568f8e6e"
+  "sig": "2651f8852f"
  },
  "news-hyundai-tucson-2027.html#thumb@16x10": {
   "file": "images/home/news-hyundai-tucson-2027-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#8a7e6c",
-  "sig": "22816c767e"
+  "sig": "5ac7fc7a59"
  },
  "news-hyundai-tucson-2027.html#thumb@16x9": {
   "file": "images/home/news-hyundai-tucson-2027-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#8a7d6c",
-  "sig": "bff24e4416"
+  "sig": "62e7e9939b"
  },
  "news-hyundai-tucson-2027.html#thumb@2x1": {
   "file": "images/home/news-hyundai-tucson-2027-thumb-2x1.webp",
   "w": 560,
   "h": 328,
   "bg": "#8b7e6c",
-  "sig": "4de54420bb",
+  "sig": "eb546ae71e",
   "contain": true
  },
  "news-lamborghini-temerario-spyder-explained.html#story": {
@@ -601,210 +629,210 @@
   "w": 1200,
   "h": 675,
   "bg": "#724e32",
-  "sig": "5aeeb07029"
+  "sig": "027bd45cb4"
  },
  "news-lamborghini-temerario-spyder-explained.html#thumb@16x10": {
   "file": "images/home/news-lamborghini-temerario-spyder-explained-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#765134",
-  "sig": "15c1868706"
+  "sig": "35c0ffb030"
  },
  "news-lamborghini-temerario-spyder-explained.html#thumb@16x9": {
   "file": "images/home/news-lamborghini-temerario-spyder-explained-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#724e32",
-  "sig": "f67b236e9b"
+  "sig": "8c76dbc9b4"
  },
  "news-lamborghini-temerario-spyder-explained.html#thumb@2x1": {
   "file": "images/home/news-lamborghini-temerario-spyder-explained-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#775031",
-  "sig": "f6275e4201"
+  "sig": "ec4c4520c7"
  },
  "news-land-rover-defender-dakar.html#story": {
   "file": "images/home/news-land-rover-defender-dakar-story-16x9.webp",
   "w": 853,
   "h": 480,
   "bg": "#040404",
-  "sig": "e8014aaded"
+  "sig": "a32e11d113"
  },
  "news-land-rover-defender-dakar.html#thumb@16x10": {
   "file": "images/home/news-land-rover-defender-dakar-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#050404",
-  "sig": "8593891dc6"
+  "sig": "db8811cfc9"
  },
  "news-land-rover-defender-dakar.html#thumb@16x9": {
   "file": "images/home/news-land-rover-defender-dakar-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#040404",
-  "sig": "3a46e7f2cf"
+  "sig": "022c23de7a"
  },
  "news-land-rover-defender-dakar.html#thumb@2x1": {
   "file": "images/home/news-land-rover-defender-dakar-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#040403",
-  "sig": "f7805cd259"
+  "sig": "a4754233f6"
  },
  "news-mahindra-xev-9s-bharat-ncap.html#story": {
   "file": "images/home/news-mahindra-xev-9s-bharat-ncap-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#1f1f1f",
-  "sig": "cc210cbef1"
+  "sig": "8ee05e9c8a"
  },
  "news-mahindra-xev-9s-bharat-ncap.html#thumb@16x10": {
   "file": "images/home/news-mahindra-xev-9s-bharat-ncap-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#1f1f1f",
-  "sig": "6b5b4e7b53"
+  "sig": "e69c627485"
  },
  "news-mahindra-xev-9s-bharat-ncap.html#thumb@16x9": {
   "file": "images/home/news-mahindra-xev-9s-bharat-ncap-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#1f1f1f",
-  "sig": "17adcfc641"
+  "sig": "06f6850d7c"
  },
  "news-mahindra-xev-9s-bharat-ncap.html#thumb@2x1": {
   "file": "images/home/news-mahindra-xev-9s-bharat-ncap-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#1d1d1d",
-  "sig": "d96bfc340f"
+  "sig": "873c35cdfb"
  },
  "news-mahindra-xuv-3xo-cng-bncap.html#story": {
   "file": "images/home/news-mahindra-xuv-3xo-cng-bncap-story-16x9.webp",
   "w": 1200,
   "h": 674,
   "bg": "#1a1816",
-  "sig": "47e7fc366d"
+  "sig": "26c9eeab33"
  },
  "news-mahindra-xuv-3xo-cng-bncap.html#thumb@16x10": {
   "file": "images/home/news-mahindra-xuv-3xo-cng-bncap-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#1c1918",
-  "sig": "15fa5c22ec"
+  "sig": "cee01fc358"
  },
  "news-mahindra-xuv-3xo-cng-bncap.html#thumb@16x9": {
   "file": "images/home/news-mahindra-xuv-3xo-cng-bncap-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#1a1816",
-  "sig": "6f7a9ecadb"
+  "sig": "883ededef4"
  },
  "news-mahindra-xuv-3xo-cng-bncap.html#thumb@2x1": {
   "file": "images/home/news-mahindra-xuv-3xo-cng-bncap-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#161413",
-  "sig": "286a8ffd81"
+  "sig": "560f85f069"
  },
  "news-mg-couture-editions.html#story": {
   "file": "images/home/news-mg-couture-editions-story-16x9.webp",
   "w": 800,
   "h": 450,
   "bg": "#100e0c",
-  "sig": "2cd3f5d1dd"
+  "sig": "efe244655a"
  },
  "news-mg-couture-editions.html#thumb@16x10": {
   "file": "images/home/news-mg-couture-editions-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#100e0c",
-  "sig": "4e18f09e75"
+  "sig": "c9932363ad"
  },
  "news-mg-couture-editions.html#thumb@16x9": {
   "file": "images/home/news-mg-couture-editions-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#100e0c",
-  "sig": "14157e0a4e"
+  "sig": "da1256571c"
  },
  "news-mg-couture-editions.html#thumb@2x1": {
   "file": "images/home/news-mg-couture-editions-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#120f0d",
-  "sig": "c7fe3778e5"
+  "sig": "c29b76ab66"
  },
  "news-porsche-cayenne-electric-india.html#story": {
   "file": "images/home/news-porsche-cayenne-electric-india-story-16x9.webp",
   "w": 752,
   "h": 423,
   "bg": "#0e0d0b",
-  "sig": "9e21564c4e"
+  "sig": "dc358617d6"
  },
  "news-porsche-cayenne-electric-india.html#thumb@16x10": {
   "file": "images/home/news-porsche-cayenne-electric-india-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#0f0f0c",
-  "sig": "1cb941e999"
+  "sig": "e16eb301ad"
  },
  "news-porsche-cayenne-electric-india.html#thumb@16x9": {
   "file": "images/home/news-porsche-cayenne-electric-india-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#0e0d0b",
-  "sig": "63dd384d54"
+  "sig": "6128f0388e"
  },
  "news-porsche-cayenne-electric-india.html#thumb@2x1": {
   "file": "images/home/news-porsche-cayenne-electric-india-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#0a0a08",
-  "sig": "49f3eaa9b4"
+  "sig": "24369fe332"
  },
  "news-skoda-octavia-rs-second-batch.html#story": {
   "file": "images/home/news-skoda-octavia-rs-second-batch-story-16x9.webp",
   "w": 883,
   "h": 496,
   "bg": "#2c2025",
-  "sig": "d8f9a56ebe"
+  "sig": "3464bf339a"
  },
  "news-skoda-octavia-rs-second-batch.html#thumb@16x10": {
   "file": "images/home/news-skoda-octavia-rs-second-batch-thumb-16x10.webp",
   "w": 560,
   "h": 349,
   "bg": "#2c2127",
-  "sig": "eb770297fc"
+  "sig": "cfa7a789d1"
  },
  "news-skoda-octavia-rs-second-batch.html#thumb@16x9": {
   "file": "images/home/news-skoda-octavia-rs-second-batch-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#2c2025",
-  "sig": "0218a4e533"
+  "sig": "e2c06f1ff6"
  },
  "news-skoda-octavia-rs-second-batch.html#thumb@2x1": {
   "file": "images/home/news-skoda-octavia-rs-second-batch-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#2d2025",
-  "sig": "b03bd8418d"
+  "sig": "fba4f5d643"
  },
  "news-slate-truck-ev.html#story": {
   "file": "images/home/news-slate-truck-ev-story-16x9.webp",
   "w": 825,
   "h": 464,
   "bg": "#070706",
-  "sig": "c2bae8da0f"
+  "sig": "80110e6518"
  },
  "news-slate-truck-ev.html#thumb@16x10": {
   "file": "images/home/news-slate-truck-ev-thumb-16x10.webp",
   "w": 560,
   "h": 303,
   "bg": "#060606",
-  "sig": "e0086ca0d3",
+  "sig": "3a401d5799",
   "contain": true
  },
  "news-slate-truck-ev.html#thumb@16x9": {
@@ -812,238 +840,238 @@
   "w": 560,
   "h": 315,
   "bg": "#070706",
-  "sig": "a81c19e9f5"
+  "sig": "13fdff03ed"
  },
  "news-slate-truck-ev.html#thumb@2x1": {
   "file": "images/home/news-slate-truck-ev-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#060606",
-  "sig": "4728a4a29e"
+  "sig": "5b1795f538"
  },
  "news-tata-price-increase-december-2026.html#story": {
   "file": "images/home/news-tata-price-increase-december-2026-story-16x9.webp",
   "w": 838,
   "h": 471,
   "bg": "#6b5c3d",
-  "sig": "3376f72825"
+  "sig": "9c7d628033"
  },
  "news-tata-price-increase-december-2026.html#thumb@16x10": {
   "file": "images/home/news-tata-price-increase-december-2026-thumb-16x10.webp",
   "w": 560,
   "h": 349,
   "bg": "#68583c",
-  "sig": "02f4805a88"
+  "sig": "665bec18af"
  },
  "news-tata-price-increase-december-2026.html#thumb@16x9": {
   "file": "images/home/news-tata-price-increase-december-2026-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#6b5c3d",
-  "sig": "601a783311"
+  "sig": "d8db2dda15"
  },
  "news-tata-price-increase-december-2026.html#thumb@2x1": {
   "file": "images/home/news-tata-price-increase-december-2026-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#6e5f3e",
-  "sig": "4f010666a5"
+  "sig": "dbc3fbfe4d"
  },
  "news-tata-sierra-ev-bharat-ncap.html#story": {
   "file": "images/home/news-tata-sierra-ev-bharat-ncap-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#18181a",
-  "sig": "082d0bdd2e"
+  "sig": "868a0350e4"
  },
  "news-tata-sierra-ev-bharat-ncap.html#thumb@16x10": {
   "file": "images/home/news-tata-sierra-ev-bharat-ncap-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#18181a",
-  "sig": "56146ad209"
+  "sig": "2a97b41de1"
  },
  "news-tata-sierra-ev-bharat-ncap.html#thumb@16x9": {
   "file": "images/home/news-tata-sierra-ev-bharat-ncap-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#18181a",
-  "sig": "d64445a7f0"
+  "sig": "f66000cd61"
  },
  "news-tata-sierra-ev-bharat-ncap.html#thumb@2x1": {
   "file": "images/home/news-tata-sierra-ev-bharat-ncap-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#141416",
-  "sig": "0fbc7489bd"
+  "sig": "0783a9df94"
  },
  "news-tesla-roadster-reveal-2026.html#story": {
   "file": "images/home/news-tesla-roadster-reveal-2026-story-16x9.webp",
   "w": 986,
   "h": 555,
   "bg": "#824d37",
-  "sig": "e74fd3dc0b"
+  "sig": "8c3276fbd1"
  },
  "news-tesla-roadster-reveal-2026.html#thumb@16x10": {
   "file": "images/home/news-tesla-roadster-reveal-2026-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#7f4c38",
-  "sig": "df71a40f7b"
+  "sig": "cb42ca8e54"
  },
  "news-tesla-roadster-reveal-2026.html#thumb@16x9": {
   "file": "images/home/news-tesla-roadster-reveal-2026-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#824d37",
-  "sig": "553f4f7550"
+  "sig": "cf87ffdd53"
  },
  "news-tesla-roadster-reveal-2026.html#thumb@2x1": {
   "file": "images/home/news-tesla-roadster-reveal-2026-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#824d37",
-  "sig": "ea3a0ef97b"
+  "sig": "0cdb58fdd8"
  },
  "news-yangwang-altior-reveal.html#story": {
   "file": "images/home/news-yangwang-altior-reveal-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#382a22",
-  "sig": "5ad3f17227"
+  "sig": "bc9c97e22f"
  },
  "news-yangwang-altior-reveal.html#thumb@16x10": {
   "file": "images/home/news-yangwang-altior-reveal-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#382921",
-  "sig": "a66760e3e1"
+  "sig": "c943920276"
  },
  "news-yangwang-altior-reveal.html#thumb@16x9": {
   "file": "images/home/news-yangwang-altior-reveal-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#382a22",
-  "sig": "b91926fb31"
+  "sig": "bb1a565656"
  },
  "news-yangwang-altior-reveal.html#thumb@2x1": {
   "file": "images/home/news-yangwang-altior-reveal-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#392b23",
-  "sig": "26ed49887c"
+  "sig": "1c66c3b861"
  },
  "reviews/2026-brezza-vs-fronx/#story": {
   "file": "images/home/reviews-2026-brezza-vs-fronx-story-16x9.webp",
   "w": 999,
   "h": 562,
   "bg": "#050504",
-  "sig": "480834835f"
+  "sig": "148f474d4d"
  },
  "reviews/2026-brezza-vs-fronx/#thumb@16x10": {
   "file": "images/home/reviews-2026-brezza-vs-fronx-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#050505",
-  "sig": "36b58ccbd2"
+  "sig": "3fd064e45a"
  },
  "reviews/2026-brezza-vs-fronx/#thumb@16x9": {
   "file": "images/home/reviews-2026-brezza-vs-fronx-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#050504",
-  "sig": "c68eef6b13"
+  "sig": "16dbde285e"
  },
  "reviews/2026-brezza-vs-fronx/#thumb@2x1": {
   "file": "images/home/reviews-2026-brezza-vs-fronx-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#050505",
-  "sig": "8b0a4318e5"
+  "sig": "09d28688b0"
  },
  "reviews/2026-brezza-vs-nexon/#story": {
   "file": "images/home/reviews-2026-brezza-vs-nexon-story-16x9.webp",
   "w": 800,
   "h": 450,
   "bg": "#140d0f",
-  "sig": "80602e316f"
+  "sig": "60891eacba"
  },
  "reviews/2026-brezza-vs-nexon/#thumb@16x10": {
   "file": "images/home/reviews-2026-brezza-vs-nexon-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#130c0e",
-  "sig": "0f323a2621"
+  "sig": "1a79d1a184"
  },
  "reviews/2026-brezza-vs-nexon/#thumb@16x9": {
   "file": "images/home/reviews-2026-brezza-vs-nexon-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#140d0f",
-  "sig": "46696c196b"
+  "sig": "00b2ed0f6d"
  },
  "reviews/2026-brezza-vs-nexon/#thumb@2x1": {
   "file": "images/home/reviews-2026-brezza-vs-nexon-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#150f11",
-  "sig": "5b3aac545a"
+  "sig": "0b238573c1"
  },
  "reviews/2026-isuzu-v-cross-review/#story": {
   "file": "images/home/reviews-2026-isuzu-v-cross-review-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#62584c",
-  "sig": "f5147f94f0"
+  "sig": "7c9a35760d"
  },
  "reviews/2026-isuzu-v-cross-review/#thumb@16x10": {
   "file": "images/home/reviews-2026-isuzu-v-cross-review-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#62574b",
-  "sig": "7dc6514ad7"
+  "sig": "9f828760c1"
  },
  "reviews/2026-isuzu-v-cross-review/#thumb@16x9": {
   "file": "images/home/reviews-2026-isuzu-v-cross-review-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#62584c",
-  "sig": "2b76329252"
+  "sig": "ee70b3ed05"
  },
  "reviews/2026-isuzu-v-cross-review/#thumb@2x1": {
   "file": "images/home/reviews-2026-isuzu-v-cross-review-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#5f5549",
-  "sig": "3687b07d76"
+  "sig": "ee936513bd"
  },
  "reviews/2026-kia-seltos-review/#story": {
   "file": "images/home/reviews-2026-kia-seltos-review-story-16x9.webp",
   "w": 804,
   "h": 453,
   "bg": "#766e66",
-  "sig": "726cbd1725"
+  "sig": "cad1684831"
  },
  "reviews/2026-kia-seltos-review/#thumb@16x10": {
   "file": "images/home/reviews-2026-kia-seltos-review-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#786f67",
-  "sig": "d646c166b1"
+  "sig": "5e89058838"
  },
  "reviews/2026-kia-seltos-review/#thumb@16x9": {
   "file": "images/home/reviews-2026-kia-seltos-review-thumb-16x9.webp",
   "w": 560,
   "h": 316,
   "bg": "#766e66",
-  "sig": "976ad4c453"
+  "sig": "d9110aab37"
  },
  "reviews/2026-kia-seltos-review/#thumb@2x1": {
   "file": "images/home/reviews-2026-kia-seltos-review-thumb-2x1.webp",
   "w": 560,
   "h": 279,
   "bg": "#736b62",
-  "sig": "94c294ba0b"
+  "sig": "166bcf5a78"
  },
  "reviews/2026-mahindra-be6-sporteq-review/#story": {
   "file": "images/home/reviews-2026-mahindra-be6-sporteq-review-story-16x9.webp",
@@ -1078,112 +1106,112 @@
   "w": 1200,
   "h": 676,
   "bg": "#504030",
-  "sig": "0c2d8b71c0"
+  "sig": "f47c11c2d9"
  },
  "reviews/2026-mahindra-thar-roxx-4x4-review/#thumb@16x10": {
   "file": "images/home/reviews-2026-mahindra-thar-roxx-4x4-review-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#544433",
-  "sig": "5c613543b1"
+  "sig": "dac196e791"
  },
  "reviews/2026-mahindra-thar-roxx-4x4-review/#thumb@16x9": {
   "file": "images/home/reviews-2026-mahindra-thar-roxx-4x4-review-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#504030",
-  "sig": "aa3b1b940a"
+  "sig": "b1e0a23ed2"
  },
  "reviews/2026-mahindra-thar-roxx-4x4-review/#thumb@2x1": {
   "file": "images/home/reviews-2026-mahindra-thar-roxx-4x4-review-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#4b3c2d",
-  "sig": "be8d73d8d1"
+  "sig": "3564a1fbaf"
  },
  "reviews/2026-mahindra-xev-9s-review/#story": {
   "file": "images/home/reviews-2026-mahindra-xev-9s-review-story-16x9.webp",
   "w": 1200,
   "h": 676,
   "bg": "#655537",
-  "sig": "0f1f45b607"
+  "sig": "268a609cc0"
  },
  "reviews/2026-mahindra-xev-9s-review/#thumb@16x10": {
   "file": "images/home/reviews-2026-mahindra-xev-9s-review-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#6b593c",
-  "sig": "d5383e155c"
+  "sig": "47243832c1"
  },
  "reviews/2026-mahindra-xev-9s-review/#thumb@16x9": {
   "file": "images/home/reviews-2026-mahindra-xev-9s-review-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#655537",
-  "sig": "5ac470de95"
+  "sig": "1dea0f1713"
  },
  "reviews/2026-mahindra-xev-9s-review/#thumb@2x1": {
   "file": "images/home/reviews-2026-mahindra-xev-9s-review-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#5b4e32",
-  "sig": "5d68c9dfd6"
+  "sig": "72bec5fcd3"
  },
  "reviews/2026-maruti-brezza-automatic/#story": {
   "file": "images/home/reviews-2026-maruti-brezza-automatic-story-16x9.webp",
   "w": 563,
   "h": 317,
   "bg": "#23100e",
-  "sig": "d8ede11002"
+  "sig": "d0ec755536"
  },
  "reviews/2026-maruti-brezza-automatic/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-automatic-thumb-16x10.webp",
   "w": 507,
   "h": 317,
   "bg": "#411b15",
-  "sig": "9802db221d"
+  "sig": "870bb254f8"
  },
  "reviews/2026-maruti-brezza-automatic/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-automatic-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#23100e",
-  "sig": "f714d18cf1"
+  "sig": "a188949630"
  },
  "reviews/2026-maruti-brezza-automatic/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-automatic-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#1c0f0d",
-  "sig": "08138841b8"
+  "sig": "0a93ff1dd6"
  },
  "reviews/2026-maruti-brezza-boot-space/#story": {
   "file": "images/home/reviews-2026-maruti-brezza-boot-space-story-16x9.webp",
   "w": 770,
   "h": 433,
   "bg": "#010101",
-  "sig": "37c839dea6"
+  "sig": "43bf3deafd"
  },
  "reviews/2026-maruti-brezza-boot-space/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-boot-space-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#020201",
-  "sig": "8f7fc287a7"
+  "sig": "0da0aee884"
  },
  "reviews/2026-maruti-brezza-boot-space/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-boot-space-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#010101",
-  "sig": "c5fce7e807"
+  "sig": "83bf1e301c"
  },
  "reviews/2026-maruti-brezza-boot-space/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-boot-space-thumb-2x1.webp",
   "w": 560,
   "h": 323,
   "bg": "#010101",
-  "sig": "bb3bddea04",
+  "sig": "fabd9f7f32",
   "contain": true
  },
  "reviews/2026-maruti-brezza-cng/#story": {
@@ -1191,56 +1219,56 @@
   "w": 1100,
   "h": 619,
   "bg": "#060606",
-  "sig": "c5e07e0c11"
+  "sig": "d3d8488037"
  },
  "reviews/2026-maruti-brezza-cng/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-cng-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#060606",
-  "sig": "38026b34aa"
+  "sig": "e6c1d9d03d"
  },
  "reviews/2026-maruti-brezza-cng/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-cng-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#060606",
-  "sig": "d8b2fdbb80"
+  "sig": "7bca68eb59"
  },
  "reviews/2026-maruti-brezza-cng/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-cng-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#050505",
-  "sig": "d7a227ce00"
+  "sig": "0dbb855804"
  },
  "reviews/2026-maruti-brezza-maintenance-cost/#story": {
   "file": "images/home/reviews-2026-maruti-brezza-maintenance-cost-story-16x9.webp",
   "w": 928,
   "h": 522,
   "bg": "#0d2c34",
-  "sig": "5d2a334c6c"
+  "sig": "44778bcfe1"
  },
  "reviews/2026-maruti-brezza-maintenance-cost/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-maintenance-cost-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#0d2c35",
-  "sig": "3ec12bac6d"
+  "sig": "29a22df89e"
  },
  "reviews/2026-maruti-brezza-maintenance-cost/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-maintenance-cost-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#0d2c34",
-  "sig": "09723ee678"
+  "sig": "96d46a08c9"
  },
  "reviews/2026-maruti-brezza-maintenance-cost/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-maintenance-cost-thumb-2x1.webp",
   "w": 560,
   "h": 310,
   "bg": "#0d2c34",
-  "sig": "aa7a564223",
+  "sig": "b923241830",
   "contain": true
  },
  "reviews/2026-maruti-brezza-mileage/#story": {
@@ -1248,28 +1276,28 @@
   "w": 896,
   "h": 504,
   "bg": "#1b2f34",
-  "sig": "a431bc8c53"
+  "sig": "4484977d8d"
  },
  "reviews/2026-maruti-brezza-mileage/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-mileage-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#1a2e34",
-  "sig": "3bc9273719"
+  "sig": "25f60abaa2"
  },
  "reviews/2026-maruti-brezza-mileage/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-mileage-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#1b2f34",
-  "sig": "7d70c99ede"
+  "sig": "d7b69926ed"
  },
  "reviews/2026-maruti-brezza-mileage/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-mileage-thumb-2x1.webp",
   "w": 560,
   "h": 321,
   "bg": "#1a2f34",
-  "sig": "3aeac13900",
+  "sig": "578c1478b8",
   "contain": true
  },
  "reviews/2026-maruti-brezza-pros-cons/#story": {
@@ -1277,496 +1305,496 @@
   "w": 755,
   "h": 425,
   "bg": "#0c0a0a",
-  "sig": "a294b69f16"
+  "sig": "bcee65c7e7"
  },
  "reviews/2026-maruti-brezza-pros-cons/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-pros-cons-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#0b0909",
-  "sig": "b5fae48065"
+  "sig": "16146bf2c7"
  },
  "reviews/2026-maruti-brezza-pros-cons/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-pros-cons-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#0c0a0a",
-  "sig": "b9aae551b2"
+  "sig": "6df630567a"
  },
  "reviews/2026-maruti-brezza-pros-cons/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-pros-cons-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#0c0b0a",
-  "sig": "99fbcd54c2"
+  "sig": "c6015a24e7"
  },
  "reviews/2026-maruti-brezza-review/#story": {
   "file": "images/home/reviews-2026-maruti-brezza-review-story-16x9.webp",
   "w": 780,
   "h": 439,
   "bg": "#b3a793",
-  "sig": "45d98e0c7d"
+  "sig": "1ffc3679f9"
  },
  "reviews/2026-maruti-brezza-review/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-review-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#b0a591",
-  "sig": "c1f3e9ab15"
+  "sig": "4b51cf9c8f"
  },
  "reviews/2026-maruti-brezza-review/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-review-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#b3a793",
-  "sig": "3398c2c247"
+  "sig": "23797d2329"
  },
  "reviews/2026-maruti-brezza-review/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-review-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#b2a58f",
-  "sig": "ae9d04cf96"
+  "sig": "b6b20a4294"
  },
  "reviews/2026-maruti-brezza-safety/#story": {
   "file": "images/home/reviews-2026-maruti-brezza-safety-story-16x9.webp",
   "w": 690,
   "h": 388,
   "bg": "#020202",
-  "sig": "858f2f3b43"
+  "sig": "649ad636a5"
  },
  "reviews/2026-maruti-brezza-safety/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-safety-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#020202",
-  "sig": "0a280fa934"
+  "sig": "aa2fbec740"
  },
  "reviews/2026-maruti-brezza-safety/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-safety-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#020202",
-  "sig": "3c0058eee9"
+  "sig": "873d4db3f7"
  },
  "reviews/2026-maruti-brezza-safety/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-safety-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#020202",
-  "sig": "280372a414"
+  "sig": "63cae57e69"
  },
  "reviews/2026-maruti-brezza-turbo-vs-petrol/#story": {
   "file": "images/home/reviews-2026-maruti-brezza-turbo-vs-petrol-story-16x9.webp",
   "w": 1100,
   "h": 619,
   "bg": "#847767",
-  "sig": "e154b77a62"
+  "sig": "41d76e5626"
  },
  "reviews/2026-maruti-brezza-turbo-vs-petrol/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-turbo-vs-petrol-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#857666",
-  "sig": "e11867ce1e"
+  "sig": "e3fd43db09"
  },
  "reviews/2026-maruti-brezza-turbo-vs-petrol/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-turbo-vs-petrol-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#847767",
-  "sig": "0401a5ade2"
+  "sig": "9774c721df"
  },
  "reviews/2026-maruti-brezza-turbo-vs-petrol/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-turbo-vs-petrol-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#857767",
-  "sig": "93b64fc02b"
+  "sig": "d600ab7e83"
  },
  "reviews/2026-maruti-brezza-variants/#story": {
   "file": "images/home/reviews-2026-maruti-brezza-variants-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#061f27",
-  "sig": "721049ee74"
+  "sig": "7b322a10fa"
  },
  "reviews/2026-maruti-brezza-variants/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-brezza-variants-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#0f2a30",
-  "sig": "f7d603b7ae"
+  "sig": "c5979d5720"
  },
  "reviews/2026-maruti-brezza-variants/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-brezza-variants-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#061f27",
-  "sig": "3538f62e44"
+  "sig": "2e9d0bb719"
  },
  "reviews/2026-maruti-brezza-variants/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-brezza-variants-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#062026",
-  "sig": "8bf20a7060"
+  "sig": "2c3f2c24c7"
  },
  "reviews/2026-maruti-swift-review/#story": {
   "file": "images/home/reviews-2026-maruti-swift-review-story-16x9.webp",
   "w": 1200,
   "h": 674,
   "bg": "#5d5241",
-  "sig": "230f431be8"
+  "sig": "6d7b0d976e"
  },
  "reviews/2026-maruti-swift-review/#thumb@16x10": {
   "file": "images/home/reviews-2026-maruti-swift-review-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#5f5443",
-  "sig": "33379830df"
+  "sig": "9400d908bd"
  },
  "reviews/2026-maruti-swift-review/#thumb@16x9": {
   "file": "images/home/reviews-2026-maruti-swift-review-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#5d5241",
-  "sig": "3c468bd900"
+  "sig": "11f3f24540"
  },
  "reviews/2026-maruti-swift-review/#thumb@2x1": {
   "file": "images/home/reviews-2026-maruti-swift-review-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#5a4f3e",
-  "sig": "8ff7e791ca"
+  "sig": "032ab896f6"
  },
  "reviews/2026-mercedes-glc-electric/#story": {
   "file": "images/home/reviews-2026-mercedes-glc-electric-story-16x9.webp",
   "w": 1200,
   "h": 675,
   "bg": "#605746",
-  "sig": "139c978023"
+  "sig": "c6da5a8df0"
  },
  "reviews/2026-mercedes-glc-electric/#tall": {
   "file": "images/home/reviews-2026-mercedes-glc-electric-tall-6x7.webp",
   "w": 646,
   "h": 754,
   "bg": "#999085",
-  "sig": "166f868441"
+  "sig": "96e8b3811b"
  },
  "reviews/2026-mercedes-glc-electric/#thumb@16x10": {
   "file": "images/home/reviews-2026-mercedes-glc-electric-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#645b4a",
-  "sig": "f35ca3d862"
+  "sig": "d74204f53b"
  },
  "reviews/2026-mercedes-glc-electric/#thumb@16x9": {
   "file": "images/home/reviews-2026-mercedes-glc-electric-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#605746",
-  "sig": "120e8e6442"
+  "sig": "10f0afa9dc"
  },
  "reviews/2026-mercedes-glc-electric/#thumb@2x1": {
   "file": "images/home/reviews-2026-mercedes-glc-electric-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#5f5645",
-  "sig": "41015be8d1"
+  "sig": "99b7abe1fe"
  },
  "reviews/2026-skoda-kylaq-review/#story": {
   "file": "images/home/reviews-2026-skoda-kylaq-review-story-16x9.webp",
   "w": 984,
   "h": 553,
   "bg": "#705c50",
-  "sig": "9c01055fb6"
+  "sig": "fecdb6437f"
  },
  "reviews/2026-skoda-kylaq-review/#thumb@16x10": {
   "file": "images/home/reviews-2026-skoda-kylaq-review-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#745e53",
-  "sig": "d9bce22667"
+  "sig": "357caec141"
  },
  "reviews/2026-skoda-kylaq-review/#thumb@16x9": {
   "file": "images/home/reviews-2026-skoda-kylaq-review-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#705c50",
-  "sig": "53ccfd0826"
+  "sig": "5c5bd27f4c"
  },
  "reviews/2026-skoda-kylaq-review/#thumb@2x1": {
   "file": "images/home/reviews-2026-skoda-kylaq-review-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#59463e",
-  "sig": "5bf5868743"
+  "sig": "40dc1cdb02"
  },
  "reviews/2026-skoda-slavia-facelift/#story": {
   "file": "images/home/reviews-2026-skoda-slavia-facelift-story-16x9.webp",
   "w": 960,
   "h": 540,
   "bg": "#5c4d40",
-  "sig": "3f9061a211"
+  "sig": "bd2472a879"
  },
  "reviews/2026-skoda-slavia-facelift/#thumb@16x10": {
   "file": "images/home/reviews-2026-skoda-slavia-facelift-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#5e5042",
-  "sig": "75d0e0a3c8"
+  "sig": "1d68da99da"
  },
  "reviews/2026-skoda-slavia-facelift/#thumb@16x9": {
   "file": "images/home/reviews-2026-skoda-slavia-facelift-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#5c4d40",
-  "sig": "95f0e731ee"
+  "sig": "7e4a977d14"
  },
  "reviews/2026-skoda-slavia-facelift/#thumb@2x1": {
   "file": "images/home/reviews-2026-skoda-slavia-facelift-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#5a4b3d",
-  "sig": "16a7fa57d0"
+  "sig": "66310604f6"
  },
  "reviews/2026-slavia-vs-virtus/#story": {
   "file": "images/home/reviews-2026-slavia-vs-virtus-story-16x9.webp",
   "w": 1100,
   "h": 619,
   "bg": "#1a1e22",
-  "sig": "f4bb51f8e1"
+  "sig": "d21e34e5c2"
  },
  "reviews/2026-slavia-vs-virtus/#thumb@16x10": {
   "file": "images/home/reviews-2026-slavia-vs-virtus-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#191c20",
-  "sig": "38ed44ee76"
+  "sig": "43de59dedd"
  },
  "reviews/2026-slavia-vs-virtus/#thumb@16x9": {
   "file": "images/home/reviews-2026-slavia-vs-virtus-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#1a1e22",
-  "sig": "5cc7298e67"
+  "sig": "812c09ba8c"
  },
  "reviews/2026-slavia-vs-virtus/#thumb@2x1": {
   "file": "images/home/reviews-2026-slavia-vs-virtus-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#1e2227",
-  "sig": "5a5dab0488"
+  "sig": "73488dcc86"
  },
  "reviews/2026-volkswagen-virtus-review/#story": {
   "file": "images/home/reviews-2026-volkswagen-virtus-review-story-16x9.webp",
   "w": 1128,
   "h": 635,
   "bg": "#ac9a83",
-  "sig": "ee48971ed4"
+  "sig": "ae4544004a"
  },
  "reviews/2026-volkswagen-virtus-review/#thumb@16x10": {
   "file": "images/home/reviews-2026-volkswagen-virtus-review-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#ab9b86",
-  "sig": "89e4dfab9b"
+  "sig": "40aed92496"
  },
  "reviews/2026-volkswagen-virtus-review/#thumb@16x9": {
   "file": "images/home/reviews-2026-volkswagen-virtus-review-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#ac9a83",
-  "sig": "a3c5679e54"
+  "sig": "b711eb5c7e"
  },
  "reviews/2026-volkswagen-virtus-review/#thumb@2x1": {
   "file": "images/home/reviews-2026-volkswagen-virtus-review-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#ab9980",
-  "sig": "7fdb8c22e8"
+  "sig": "0fdf67ebfc"
  },
  "reviews/bmw-7-series-vs-mercedes-s-class-vs-genesis-g90/#story": {
   "file": "images/home/reviews-bmw-7-series-vs-mercedes-s-class-vs-genesis-g90-story-16x9.webp",
   "w": 781,
   "h": 439,
   "bg": "#8b7053",
-  "sig": "5a3aa84692"
+  "sig": "3fd43c8572"
  },
  "reviews/bmw-7-series-vs-mercedes-s-class-vs-genesis-g90/#thumb@16x10": {
   "file": "images/home/reviews-bmw-7-series-vs-mercedes-s-class-vs-genesis-g90-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#8a7155",
-  "sig": "8149ff5d10"
+  "sig": "f2c2d60330"
  },
  "reviews/bmw-7-series-vs-mercedes-s-class-vs-genesis-g90/#thumb@16x9": {
   "file": "images/home/reviews-bmw-7-series-vs-mercedes-s-class-vs-genesis-g90-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#8b7053",
-  "sig": "0308e5f511"
+  "sig": "593caebe29"
  },
  "reviews/bmw-7-series-vs-mercedes-s-class-vs-genesis-g90/#thumb@2x1": {
   "file": "images/home/reviews-bmw-7-series-vs-mercedes-s-class-vs-genesis-g90-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#8b6f50",
-  "sig": "92085a3bce"
+  "sig": "179225b613"
  },
  "reviews/bmw-x5-vs-genesis-gv80-vs-volvo-xc90/#story": {
   "file": "images/home/reviews-bmw-x5-vs-genesis-gv80-vs-volvo-xc90-story-16x9.webp",
   "w": 748,
   "h": 421,
   "bg": "#232c31",
-  "sig": "2d957b4306"
+  "sig": "17d0f9823a"
  },
  "reviews/bmw-x5-vs-genesis-gv80-vs-volvo-xc90/#thumb@16x10": {
   "file": "images/home/reviews-bmw-x5-vs-genesis-gv80-vs-volvo-xc90-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#222b30",
-  "sig": "d7eb8bce7f"
+  "sig": "b626fe2466"
  },
  "reviews/bmw-x5-vs-genesis-gv80-vs-volvo-xc90/#thumb@16x9": {
   "file": "images/home/reviews-bmw-x5-vs-genesis-gv80-vs-volvo-xc90-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#232c31",
-  "sig": "9fc37afed1"
+  "sig": "17efc1eca8"
  },
  "reviews/bmw-x5-vs-genesis-gv80-vs-volvo-xc90/#thumb@2x1": {
   "file": "images/home/reviews-bmw-x5-vs-genesis-gv80-vs-volvo-xc90-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#242e33",
-  "sig": "9a05177903"
+  "sig": "40a20677fb"
  },
  "reviews/kia-syros-ev/#story": {
   "file": "images/home/reviews-kia-syros-ev-story-16x9.webp",
   "w": 996,
   "h": 560,
   "bg": "#53514a",
-  "sig": "789907f173"
+  "sig": "08c7343110"
  },
  "reviews/kia-syros-ev/#thumb@16x10": {
   "file": "images/home/reviews-kia-syros-ev-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#757066",
-  "sig": "4c6acd7bd6"
+  "sig": "ef2ce07d17"
  },
  "reviews/kia-syros-ev/#thumb@16x9": {
   "file": "images/home/reviews-kia-syros-ev-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#53514a",
-  "sig": "730619fb05"
+  "sig": "2d2b25c0dd"
  },
  "reviews/kia-syros-ev/#thumb@2x1": {
   "file": "images/home/reviews-kia-syros-ev-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#514f48",
-  "sig": "682b05ab62"
+  "sig": "e87b93e1fd"
  },
  "reviews/range-rover-sport-vs-bmw-x5-vs-mercedes-gle/#story": {
   "file": "images/home/reviews-range-rover-sport-vs-bmw-x5-vs-mercedes-gle-story-16x9.webp",
   "w": 759,
   "h": 427,
   "bg": "#262b30",
-  "sig": "409a67905c"
+  "sig": "12d621f1ba"
  },
  "reviews/range-rover-sport-vs-bmw-x5-vs-mercedes-gle/#thumb@16x10": {
   "file": "images/home/reviews-range-rover-sport-vs-bmw-x5-vs-mercedes-gle-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#252a2f",
-  "sig": "3c1d29c0cf"
+  "sig": "a4b012de1a"
  },
  "reviews/range-rover-sport-vs-bmw-x5-vs-mercedes-gle/#thumb@16x9": {
   "file": "images/home/reviews-range-rover-sport-vs-bmw-x5-vs-mercedes-gle-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#262b30",
-  "sig": "f86cf897e6"
+  "sig": "dbb52d1064"
  },
  "reviews/range-rover-sport-vs-bmw-x5-vs-mercedes-gle/#thumb@2x1": {
   "file": "images/home/reviews-range-rover-sport-vs-bmw-x5-vs-mercedes-gle-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#262c31",
-  "sig": "747f679534"
+  "sig": "bdc94e4348"
  },
  "reviews/tata-altroz/#story": {
   "file": "images/home/reviews-tata-altroz-story-16x9.webp",
   "w": 967,
   "h": 544,
   "bg": "#5f5246",
-  "sig": "7432934ba8"
+  "sig": "2c321bc1c1"
  },
  "reviews/tata-altroz/#thumb@16x10": {
   "file": "images/home/reviews-tata-altroz-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#635548",
-  "sig": "dfacf5c1a3"
+  "sig": "61f1995160"
  },
  "reviews/tata-altroz/#thumb@16x9": {
   "file": "images/home/reviews-tata-altroz-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#5f5246",
-  "sig": "deeacee04e"
+  "sig": "8313b1b9a8"
  },
  "reviews/tata-altroz/#thumb@2x1": {
   "file": "images/home/reviews-tata-altroz-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#615245",
-  "sig": "2b3aa5db43"
+  "sig": "62557f99ec"
  },
  "reviews/toyota-hilux/#story": {
   "file": "images/home/reviews-toyota-hilux-story-16x9.webp",
   "w": 1024,
   "h": 576,
   "bg": "#9ca09d",
-  "sig": "931dcef949"
+  "sig": "f96467a99e"
  },
  "reviews/toyota-hilux/#thumb@16x10": {
   "file": "images/home/reviews-toyota-hilux-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#a2a6a3",
-  "sig": "4a5c82c7c6"
+  "sig": "239c972418"
  },
  "reviews/toyota-hilux/#thumb@16x9": {
   "file": "images/home/reviews-toyota-hilux-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#9ca09d",
-  "sig": "caf5d1bcef"
+  "sig": "55d0e3c40d"
  },
  "reviews/toyota-hilux/#thumb@2x1": {
   "file": "images/home/reviews-toyota-hilux-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#9ca09c",
-  "sig": "a284369910"
+  "sig": "0aee23ce85"
  },
  "upcoming#news-denza-d9-z9-gt-india-launch.html": {
   "file": "images/home/upcoming-news-denza-d9-z9-gt-india-launch-16x9.webp",
   "w": 900,
   "h": 506,
   "bg": "#563924",
-  "sig": "2e4c791b1a"
+  "sig": "cdef2231b8"
  },
  "upcoming#news-hyundai-tucson-2027.html": {
   "file": "images/home/upcoming-news-hyundai-tucson-2027-16x9.webp",
   "w": 682,
   "h": 383,
   "bg": "#908270",
-  "sig": "b50a3901e8"
+  "sig": "9ac6a4014b"
  }
 }

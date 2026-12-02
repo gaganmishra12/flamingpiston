@@ -12,8 +12,13 @@
    "description": "The ALPHA, the first electric SUV Honda makes in India, starts at ₹18.99 lakh, or ₹10.89 lakh with a battery lease. Range, charging and what to ask first.",
    "image": "/images/news-honda-alpha-global-debut.jpg",
    "imageCredit": "AI illustration: FlamingPiston, based on a Honda photo of the 0 α concept",
-   "thumbnail": null,
-   "focal": null,
+   "thumbnail": "/images/home/news-honda-alpha-global-debut-thumb-16x10.webp",
+   "focal": [
+    0.29,
+    0.3,
+    0.9,
+    0.79
+   ],
    "banner": null,
    "vehicles": [],
    "priority": 3,
