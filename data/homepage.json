@@ -8,9 +8,9 @@
 
   "hero": {
     "_about": "Main lead story (static, never rotates; any category: news, launch, comparison, guide or Buyer's Brief). To feature a story: put its URL in 'article' (as in the sitemap, no leading slash) and give it a 'hero' banner below; optional 'start' / 'end' dates (YYYY-MM-DD, India time, both inclusive) are checked at every rebuild. Leave 'article' empty, or let it expire, and the newest Priority 1 hero-eligible story with a hero banner leads (priorities are in data/articles.json). A routine (Priority 3) story never leads just because it is newest.",
-    "article": "",
-    "start": "",
-    "end": ""
+    "article": "news-jsw-combat-launch-price.html",
+    "start": "2026-12-04",
+    "end": "2026-12-11"
   },
 
   "comparison": {
@@ -44,6 +44,7 @@
 
   "banners": {
     "_about": "Homepage banners, one per article, made for the layout (see docs/HOMEPAGE-BANNERS.md for sizes and prompt templates). kind: hero (2400x1000) | compare (2400x1000) | launch, upcoming (2400x800) | culture (3000x750), or a list of kinds when one image serves two spots. 'subject' = the car(s) bounding box [left, top, right, bottom] as fractions; the car must sit on the right with the left side dark and empty. compare also needs 'split' (x of the gap between the cars). launch/upcoming need 'status' (one dated line from the story). Optional: headline, dek, name, label, link, credit.",
+    "news-jsw-combat-launch-price.html": { "kind": "hero", "src": "images/banners/news-jsw-combat-launch-price.jpg", "subject": [0.5, 0.26, 0.97, 0.88], "credit": "Image: JSW Motors, edited by FlamingPiston" },
     "reviews/2026-mahindra-thar-roxx-4x4-review/": { "kind": "hero", "src": "images/banners/2026-mahindra-thar-roxx-4x4-review.jpg", "subject": [0.42, 0.11, 0.97, 0.93], "credit": "Image: Mahindra, edited by FlamingPiston" },
     "comparisons/tata-sierra-ev-vs-mahindra-be-6/": { "kind": "compare", "src": "images/banners/tata-sierra-ev-vs-mahindra-be-6.jpg", "subject": [0.39, 0.25, 0.97, 0.81], "split": 0.68,
       "headline": "Sierra EV vs BE 6", "dek": "Both are five-star Bharat NCAP cars that start ₹66,000 apart. Safety detail, price, range, charging and space, compared.",

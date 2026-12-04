@@ -19,12 +19,17 @@
     0.98,
     0.8
    ],
-   "banner": null,
+   "banner": {
+    "kind": "hero",
+    "file": "/images/home/banner-news-jsw-combat-launch-price.webp",
+    "credit": "Image: JSW Motors, edited by FlamingPiston"
+   },
    "vehicles": [],
    "priority": 3,
    "heroEligible": false,
    "status": "published",
    "homepage": [
+    "lead",
     "latest-stories"
    ],
    "revisionPending": false
@@ -685,9 +690,7 @@
    "priority": 1,
    "heroEligible": true,
    "status": "published",
-   "homepage": [
-    "lead"
-   ],
+   "homepage": [],
    "revisionPending": false
   },
   {

@@ -48,6 +48,13 @@
   "bg": "#2c1f1d",
   "sig": "42c6805008"
  },
+ "banner#news-jsw-combat-launch-price.html": {
+  "file": "images/home/banner-news-jsw-combat-launch-price.webp",
+  "w": 1600,
+  "h": 667,
+  "bg": "#1d2528",
+  "sig": "b60753559e"
+ },
  "banner#news-tesla-roadster-reveal-2026.html": {
   "file": "images/home/banner-news-tesla-roadster-reveal-2026.webp",
   "w": 2000,
