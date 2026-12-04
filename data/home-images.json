@@ -653,6 +653,34 @@
   "sig": "10ccb59c60",
   "contain": true
  },
+ "news-jsw-combat-launch-price.html#story": {
+  "file": "images/home/news-jsw-combat-launch-price-story-16x9.webp",
+  "w": 1116,
+  "h": 628,
+  "bg": "#303837",
+  "sig": "166057eb2d"
+ },
+ "news-jsw-combat-launch-price.html#thumb@16x10": {
+  "file": "images/home/news-jsw-combat-launch-price-thumb-16x10.webp",
+  "w": 560,
+  "h": 350,
+  "bg": "#333a39",
+  "sig": "61715686b5"
+ },
+ "news-jsw-combat-launch-price.html#thumb@16x9": {
+  "file": "images/home/news-jsw-combat-launch-price-thumb-16x9.webp",
+  "w": 560,
+  "h": 315,
+  "bg": "#303837",
+  "sig": "bc5661973c"
+ },
+ "news-jsw-combat-launch-price.html#thumb@2x1": {
+  "file": "images/home/news-jsw-combat-launch-price-thumb-2x1.webp",
+  "w": 560,
+  "h": 280,
+  "bg": "#253030",
+  "sig": "5dc3d36334"
+ },
  "news-lamborghini-temerario-spyder-explained.html#story": {
   "file": "images/home/news-lamborghini-temerario-spyder-explained-story-16x9.webp",
   "w": 1200,

@@ -24,6 +24,7 @@
     "news-honda-alpha-global-debut.html": {"id": "news-honda-alpha-global-debut", "priority": 3, "status": "published"},
     "news-honda-november-2026-offers.html": {"id": "news-honda-november-2026-offers", "priority": 2, "status": "published"},
     "news-hyundai-tucson-2027.html": {"id": "news-hyundai-tucson-2027", "priority": 2, "status": "published"},
+    "news-jsw-combat-launch-price.html": {"id": "news-jsw-combat-launch-price", "priority": 3, "status": "published"},
     "news-kia-sorento-india-launch.html": {"id": "news-kia-sorento-india-launch", "priority": 3, "status": "published"},
     "news-lamborghini-temerario-spyder-explained.html": {"id": "news-lamborghini-temerario-spyder-explained", "priority": 3, "status": "published", "subtype": "explainer"},
     "news-land-rover-defender-dakar.html": {"id": "news-land-rover-defender-dakar", "priority": 3, "status": "published", "cardImage": "tile"},

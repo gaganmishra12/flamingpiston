@@ -58,6 +58,7 @@
 
   "images": {
     "_about": "Per article: 'hero' (exact 16:10 'box' for the lead story) and 'thumb' ('subject' = the car's bounding box; scripts/make-home-images.py frames it at every slot ratio: 16:10, 2:1 and 16:9, plus a large 16:9 'story' crop for the Latest Stories lead). Optional 'area' keeps baked-in headlines out; 'erase' paints headline text off a plain studio wall. Optional 'tall' (Latest Reviews only): a squarish photo with the whole car and space around it, plus 'subject', 'alt' and 'credit'; cut at 6:7 so it fills the card height on desktop.",
+    "news-jsw-combat-launch-price.html": { "thumb": { "src": "images/news-jsw-combat-launch-price.jpg", "subject": [0.38, 0.25, 0.98, 0.8], "alt": "Olive-green JSW Combat SUV on a wet mountain road at dusk" } },
     "comparisons/honda-alpha-vs-tata-sierra-ev-vs-mahindra-be-6/": { "thumb": { "src": "images/honda-alpha-vs-tata-sierra-ev-vs-mahindra-be-6-hero.jpg", "subject": [0.02, 0.28, 0.99, 0.8], "alt": "Honda Alpha, Tata Sierra EV and Mahindra BE 6 (AI illustration)" } },
     "reviews/2026-mahindra-xev-9s-review/": {
       "thumb": {"src": "images/mahindra-xev-9s-review-hero.jpg", "subject": [0.29, 0.19, 0.985, 0.85], "area": [0, 0, 1, 0.92], "erase": [[0, 0.18, 0.305, 0.6]], "keep": [[0.3, 0.19, 0.985, 0.85]], "eraseAll": true, "alt": "White Mahindra XEV 9S electric SUV"}
