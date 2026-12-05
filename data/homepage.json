@@ -148,6 +148,9 @@
     "guides/innova-hycross-facelift-buy-now-or-wait/": {
       "thumb": { "src": "images/innova-hycross-facelift-launched-hero.jpg", "subject": [0.04, 0.22, 0.585, 0.74], "area": [0, 0, 0.595, 1] }
     },
+    "guides/best-value-cars-under-10-lakh/": {
+      "thumb": { "src": "images/best-value-cars-under-10-lakh-hero.jpg", "subject": [0.04, 0.36, 0.98, 0.74], "alt": "A Renault Triber, Maruti Dzire, Tata Punch and Skoda Kylaq parked side by side in a car showroom" }
+    },
     "guides/5-star-bharat-ncap-cars-under-10-lakh/": {
       "thumb": { "src": "images/bharat-ncap-cars-under-10-lakh-hero-photo.jpg", "subject": [0.18, 0.3, 0.75, 0.77] }
     },

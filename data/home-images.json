@@ -322,6 +322,35 @@
   "bg": "#726963",
   "sig": "5aff22b7f7"
  },
+ "guides/best-value-cars-under-10-lakh/#story": {
+  "file": "images/home/guides-best-value-cars-under-10-lakh-story-16x9.webp",
+  "w": 1200,
+  "h": 675,
+  "bg": "#696f6a",
+  "sig": "39ecca6199"
+ },
+ "guides/best-value-cars-under-10-lakh/#thumb@16x10": {
+  "file": "images/home/guides-best-value-cars-under-10-lakh-thumb-16x10.webp",
+  "w": 560,
+  "h": 322,
+  "bg": "#69706a",
+  "sig": "dc01980692",
+  "contain": true
+ },
+ "guides/best-value-cars-under-10-lakh/#thumb@16x9": {
+  "file": "images/home/guides-best-value-cars-under-10-lakh-thumb-16x9.webp",
+  "w": 560,
+  "h": 315,
+  "bg": "#696f6a",
+  "sig": "6efa42745a"
+ },
+ "guides/best-value-cars-under-10-lakh/#thumb@2x1": {
+  "file": "images/home/guides-best-value-cars-under-10-lakh-thumb-2x1.webp",
+  "w": 560,
+  "h": 280,
+  "bg": "#676e6a",
+  "sig": "3a0ec9a5b7"
+ },
  "guides/brezza-petrol-vs-cng-break-even/#story": {
   "file": "images/home/guides-brezza-petrol-vs-cng-break-even-story-16x9.webp",
   "w": 1200,

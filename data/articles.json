@@ -9,6 +9,7 @@
     "comparisons/tata-sierra-ev-vs-mahindra-be-6/": {"id": "tata-sierra-ev-vs-mahindra-be-6", "priority": 1, "status": "published"},
     "guides/5-star-bharat-ncap-cars-under-10-lakh/": {"id": "5-star-bharat-ncap-cars-under-10-lakh", "priority": 1, "status": "published"},
     "guides/baas-vs-buying-ev-battery-break-even/": {"id": "baas-vs-buying-ev-battery-break-even", "priority": 2, "status": "published"},
+    "guides/best-value-cars-under-10-lakh/": {"id": "best-value-cars-under-10-lakh", "priority": 3, "status": "published"},
     "guides/brezza-petrol-vs-cng-break-even/": {"id": "brezza-petrol-vs-cng-break-even", "priority": 2, "status": "published"},
     "guides/december-car-purchase-insured-value/": {"id": "december-car-purchase-insured-value", "priority": 3, "status": "published", "subtype": "ownership"},
     "guides/festive-car-discounts-2026/": {"id": "festive-car-discounts-2026", "priority": 2, "status": "published"},
