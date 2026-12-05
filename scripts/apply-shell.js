@@ -92,7 +92,7 @@ const DD = {
 const HOME_NAV = [['Home', '/', 'home'], ['News', '/news.html', 'news'], ['Cars', 'cars'], ['Reviews', '/reviews.html', 'reviews'], ['Compare', '/comparisons.html', 'comparisons'],
   ['Buying Guides', '/guides.html', 'guides'], ['Tools', 'tools'], ['Car Culture', '/car-culture.html', 'culture']];
 const SECONDARY = [['About', '/about.html'], ['Contact', '/contact.html'], ['Gagan Mishra', '/author-gagan-mishra.html'], ['Editorial Policy', '/editorial-policy.html'],
-  ['Review Methodology', '/review-methodology.html'], ['Fact-Checking Policy', '/fact-checking-policy.html'], ['Corrections Policy', '/corrections-policy.html'], ['Instagram @flamingpiston_in', 'https://www.instagram.com/flamingpiston_in/']];
+  ['Review Methodology', '/review-methodology.html'], ['Fact-Checking Policy', '/fact-checking-policy.html'], ['Corrections Policy', '/corrections-policy.html'], ['Instagram @flamingpiston_in', 'https://www.instagram.com/flamingpiston_in/'], ['YouTube @flamingpiston', 'https://www.youtube.com/@flamingpiston']];
 function header(cur) {
   const ddList = (k) => DD[k].map(([n, u]) => `<li><a href="${u}">${n}</a></li>`).join('');
   const items = HOME_NAV.map((it) => {
@@ -129,7 +129,7 @@ const FOOTER = `<footer class="site-footer fp-footer">
         <div class="foot-brand">
           <a href="/" class="logo" aria-label="FlamingPiston home"><img src="/assets/brand/flamingpiston_horizontal_cropped_light.svg" alt="FlamingPiston" width="249" height="20" loading="lazy"></a>
           <p>Car news, buyer’s briefs, comparisons and buying guides for India.</p>
-          <div class="foot-social"><a href="https://www.instagram.com/flamingpiston_in/" target="_blank" rel="noopener">Instagram @flamingpiston_in</a></div>
+          <div class="foot-social"><a href="https://www.instagram.com/flamingpiston_in/" target="_blank" rel="noopener">Instagram @flamingpiston_in</a><a href="https://www.youtube.com/@flamingpiston" target="_blank" rel="noopener">YouTube @flamingpiston</a></div>
         </div>
         <div><h3 class="f-h">Sections</h3><ul><li><a href="/news.html">News</a></li><li><a href="/reviews.html">Reviews</a></li><li><a href="/guides.html">Buying Guides</a></li><li><a href="/comparisons.html">Comparisons</a></li><li><a href="/tools.html">Tools</a></li><li><a href="/car-culture.html">Car Culture</a></li></ul></div>
         <div><h3 class="f-h">Company</h3><ul><li><a href="/about.html">About</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/author-gagan-mishra.html">Gagan Mishra</a></li><li><a href="/sitemap.html">Sitemap</a></li></ul></div>
