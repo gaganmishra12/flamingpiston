@@ -142,6 +142,9 @@
     "guides/festive-car-discounts-2026/": {
       "thumb": { "src": "images/festive-car-discounts-guide-hero.jpg", "subject": [0.05, 0.12, 0.95, 0.92] }
     },
+    "articles/why-porsche-911-rear-engine/": {
+      "thumb": { "src": "images/porsche-911-rear-engine-hero.jpg", "subject": [0.42, 0.36, 0.9, 0.76], "alt": "Red Porsche 911 Targa 4 GTS on a mountain road" }
+    },
     "articles/ev-claimed-vs-real-world-range/": {
       "thumb": { "src": "images/ev-real-world-range-guide-hero.jpg", "subject": [0.04, 0.27, 0.7, 0.85] }
     },

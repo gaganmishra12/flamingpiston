@@ -27,6 +27,34 @@
   "bg": "#766c5e",
   "sig": "ce8980a8f8"
  },
+ "articles/why-porsche-911-rear-engine/#story": {
+  "file": "images/home/articles-why-porsche-911-rear-engine-story-16x9.webp",
+  "w": 894,
+  "h": 502,
+  "bg": "#685340",
+  "sig": "5f1e9a689a"
+ },
+ "articles/why-porsche-911-rear-engine/#thumb@16x10": {
+  "file": "images/home/articles-why-porsche-911-rear-engine-thumb-16x10.webp",
+  "w": 560,
+  "h": 350,
+  "bg": "#695542",
+  "sig": "2bac932836"
+ },
+ "articles/why-porsche-911-rear-engine/#thumb@16x9": {
+  "file": "images/home/articles-why-porsche-911-rear-engine-thumb-16x9.webp",
+  "w": 560,
+  "h": 314,
+  "bg": "#685340",
+  "sig": "2f1bc3944e"
+ },
+ "articles/why-porsche-911-rear-engine/#thumb@2x1": {
+  "file": "images/home/articles-why-porsche-911-rear-engine-thumb-2x1.webp",
+  "w": 560,
+  "h": 279,
+  "bg": "#68513c",
+  "sig": "c8b29b01d4"
+ },
  "banner#comparisons/tata-sierra-ev-vs-mahindra-be-6/": {
   "file": "images/home/banner-comparisons-tata-sierra-ev-vs-mahindra-be-6.webp",
   "w": 1600,

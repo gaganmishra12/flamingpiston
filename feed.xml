@@ -5,7 +5,15 @@
     <link>https://flamingpiston.com/</link>
     <description>Honest automotive reviews, practical buying advice, and maintenance guides.</description>
     <language>en-in</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:15:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:16:00 GMT</lastBuildDate>
+
+    <item>
+      <title>Why the Porsche 911 Still Has Its Engine at the Rear</title>
+      <link>https://flamingpiston.com/articles/why-porsche-911-rear-engine/</link>
+      <guid>https://flamingpiston.com/articles/why-porsche-911-rear-engine/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:16:00 GMT</pubDate>
+    <description>Discover why Porsche retains the rear-engine layout in the 911, how it improves traction, its engineering challenges and what it means for drivers.</description>
+    </item>
 
     <item>
       <title>Best Value Cars Under ₹10 Lakh (December 2026)</title>
@@ -157,14 +165,6 @@
       <guid>https://flamingpiston.com/news-denza-d9-z9-gt-india-launch.html</guid>
       <pubDate>Wed, 18 Nov 2026 06:00:00 GMT</pubDate>
     <description>BYD’s luxury brand Denza has launched the D9 electric MPV at ₹90 lakh and the Z9 GT at ₹1.568 crore. How the D9 compares with the MG M9 and Vellfire.</description>
-    </item>
-
-    <item>
-      <title>XUV 3XO CNG Gets 5 Stars: How It Compares With Brezza CNG</title>
-      <link>https://flamingpiston.com/news-mahindra-xuv-3xo-cng-bncap.html</link>
-      <guid>https://flamingpiston.com/news-mahindra-xuv-3xo-cng-bncap.html</guid>
-      <pubDate>Wed, 18 Nov 2026 05:30:00 GMT</pubDate>
-    <description>The XUV 3XO CNG scored 29.36/32 for adults and 45/49 for children at Bharat NCAP. How it stacks up against the Brezza CNG on price, boot and mileage.</description>
     </item>
   </channel>
 </rss>
