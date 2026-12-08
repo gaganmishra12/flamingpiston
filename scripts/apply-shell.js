@@ -47,10 +47,11 @@ function sectionOf(rel, html) {
     'car-culture.html': 'culture', 'tools.html': 'tools' };
   if (pages[rel]) return pages[rel];
   if (!/<main class="content"/.test(html) || !/<span class="tag">/.test(html)) return '';   // about, policies, author, sitemap, 404
+  const tag = ((html.match(/<main[\s\S]*?<span class="tag">([^<]+)<\/span>/) || [])[1] || '').split('·')[0].trim();
+  if (tag === 'Car Culture') return 'culture';                         // culture stories may live under /articles/
   if (rel.startsWith('news-')) return 'news';
   if (rel.startsWith('guides/') || rel.startsWith('articles/')) return 'guides';
   if (rel.startsWith('comparisons/')) return 'comparisons';
-  const tag = ((html.match(/<main[\s\S]*?<span class="tag">([^<]+)<\/span>/) || [])[1] || '').split('·')[0].trim();
   if (tag === 'News') return 'news';
   if (tag === 'Comparison') return 'comparisons';
   if (tag === 'Guide' || tag === 'Article') return 'guides';

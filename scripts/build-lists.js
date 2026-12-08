@@ -378,6 +378,9 @@ for (const [sec, f] of Object.entries(SECTIONS)) {
 }
 const lists = { news: [], reviews: [], guides: [], comparisons: [] }; const added = []; let reviewsCatOf = null, compareCatOf = null, guidesCatOf = null;
 for (const a of articles) {
+  // Registry category "Car Culture" = Car Culture only: never listed on News, Reviews, Guides or Comparisons
+  // (an articles/ story would otherwise fall into Guides by folder).
+  if (a.ed.category === 'Car Culture') continue;
   let sec = placed.get(a.url) || sectionOf(a); if (!sec) continue;
   if (!placed.has(a.url)) added.push(`${a.url} -> ${SECTIONS[sec]}`);
   lists[sec].push(a);
