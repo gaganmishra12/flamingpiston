@@ -44,7 +44,7 @@
 
   "banners": {
     "_about": "Homepage banners, one per article, made for the layout (see docs/HOMEPAGE-BANNERS.md for sizes and prompt templates). kind: hero (2400x1000) | compare (2400x1000) | launch, upcoming (2400x800) | culture (3000x750), or a list of kinds when one image serves two spots. 'subject' = the car(s) bounding box [left, top, right, bottom] as fractions; the car must sit on the right with the left side dark and empty. compare also needs 'split' (x of the gap between the cars). launch/upcoming need 'status' (one dated line from the story). Optional: headline, dek, name, label, link, credit.",
-    "news-mahindra-xev-9e-stiluxe-launch-price.html": { "kind": "hero", "src": "images/banners/news-mahindra-xev-9e-stiluxe-launch-price.jpg", "subject": [0.39, 0.17, 0.965, 0.82], "credit": "Image: Mahindra, edited with AI by FlamingPiston",
+    "news-mahindra-xev-9e-stiluxe-launch-price.html": { "kind": "hero", "src": "images/banners/news-mahindra-xev-9e-stiluxe-launch-price.jpg", "subject": [0.488, 0.303, 0.971, 0.849], "credit": "Image: Mahindra, edited by FlamingPiston",
       "headline": "XEV 9e Stiluxe at ₹22.75 Lakh: Which One to Buy?", "dek": "The XEV 9e Stiluxe replaces the whole XEV 9e range: two batteries, four variants, and SixthSense Drive arriving by OTA in April 2027. Prices and our pick." },
     "news-jsw-combat-launch-price.html": { "kind": "hero", "src": "images/banners/news-jsw-combat-launch-price.jpg", "subject": [0.5, 0.26, 0.97, 0.88], "credit": "Image: JSW Motors, edited by FlamingPiston",
       "headline": "JSW Combat at ₹40.99 Lakh: Worth It Without 4x4?", "dek": "JSW Motors’ first SUV: a 359 PS plug-in hybrid with 89 km of electric range, but front-wheel drive. Variants, running costs and who should buy." },
@@ -62,7 +62,7 @@
 
   "images": {
     "_about": "Per article: 'hero' (exact 16:10 'box' for the lead story) and 'thumb' ('subject' = the car's bounding box; scripts/make-home-images.py frames it at every slot ratio: 16:10, 2:1 and 16:9, plus a large 16:9 'story' crop for the Latest Stories lead). Optional 'area' keeps baked-in headlines out; 'erase' paints headline text off a plain studio wall. Optional 'tall' (Latest Reviews only): a squarish photo with the whole car and space around it, plus 'subject', 'alt' and 'credit'; cut at 6:7 so it fills the card height on desktop.",
-    "news-mahindra-xev-9e-stiluxe-launch-price.html": { "thumb": { "src": "images/banners/news-mahindra-xev-9e-stiluxe-launch-price.jpg", "subject": [0.39, 0.17, 0.965, 0.82], "alt": "Red Mahindra XEV 9e Stiluxe on a wet rooftop at night with a city skyline behind" } },
+    "news-mahindra-xev-9e-stiluxe-launch-price.html": { "thumb": { "src": "images/banners/news-mahindra-xev-9e-stiluxe-launch-price.jpg", "subject": [0.488, 0.303, 0.971, 0.849], "alt": "Red Mahindra XEV 9e Stiluxe on a wet rooftop at night with a city skyline behind" } },
     "news-jsw-combat-launch-price.html": { "thumb": { "src": "images/news-jsw-combat-launch-price.jpg", "subject": [0.38, 0.25, 0.98, 0.8], "alt": "Olive-green JSW Combat SUV on a wet mountain road at dusk" } },
     "comparisons/honda-alpha-vs-tata-sierra-ev-vs-mahindra-be-6/": { "thumb": { "src": "images/honda-alpha-vs-tata-sierra-ev-vs-mahindra-be-6-hero.jpg", "subject": [0.02, 0.28, 0.99, 0.8], "alt": "Honda Alpha, Tata Sierra EV and Mahindra BE 6 (AI illustration)" } },
     "reviews/2026-mahindra-xev-9s-review/": {

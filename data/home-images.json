@@ -87,8 +87,8 @@
   "file": "images/home/banner-news-mahindra-xev-9e-stiluxe-launch-price.webp",
   "w": 1600,
   "h": 667,
-  "bg": "#363230",
-  "sig": "732b2664cd"
+  "bg": "#322f2f",
+  "sig": "a2a906b830"
  },
  "banner#news-tesla-roadster-reveal-2026.html": {
   "file": "images/home/banner-news-tesla-roadster-reveal-2026.webp",
@@ -810,31 +810,31 @@
  },
  "news-mahindra-xev-9e-stiluxe-launch-price.html#story": {
   "file": "images/home/news-mahindra-xev-9e-stiluxe-launch-price-story-16x9.webp",
-  "w": 1200,
-  "h": 675,
-  "bg": "#45403c",
-  "sig": "cde75298bf"
+  "w": 1078,
+  "h": 607,
+  "bg": "#46413d",
+  "sig": "4e92b66cc9"
  },
  "news-mahindra-xev-9e-stiluxe-launch-price.html#thumb@16x10": {
   "file": "images/home/news-mahindra-xev-9e-stiluxe-launch-price-thumb-16x10.webp",
   "w": 560,
   "h": 350,
-  "bg": "#413e3a",
-  "sig": "3ef7f26226"
+  "bg": "#423f3b",
+  "sig": "ed54c1157c"
  },
  "news-mahindra-xev-9e-stiluxe-launch-price.html#thumb@16x9": {
   "file": "images/home/news-mahindra-xev-9e-stiluxe-launch-price-thumb-16x9.webp",
   "w": 560,
   "h": 315,
-  "bg": "#45403c",
-  "sig": "096183db17"
+  "bg": "#46413d",
+  "sig": "90fdec3e7f"
  },
  "news-mahindra-xev-9e-stiluxe-launch-price.html#thumb@2x1": {
   "file": "images/home/news-mahindra-xev-9e-stiluxe-launch-price-thumb-2x1.webp",
   "w": 560,
   "h": 280,
-  "bg": "#48433d",
-  "sig": "10be2fa9f7"
+  "bg": "#4a433e",
+  "sig": "13781c5a36"
  },
  "news-mahindra-xev-9s-bharat-ncap.html#story": {
   "file": "images/home/news-mahindra-xev-9s-bharat-ncap-story-16x9.webp",
