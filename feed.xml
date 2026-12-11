@@ -5,7 +5,15 @@
     <link>https://flamingpiston.com/</link>
     <description>Honest automotive reviews, practical buying advice, and maintenance guides.</description>
     <language>en-in</language>
-    <lastBuildDate>Wed, 09 Dec 2026 09:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:00:00 GMT</lastBuildDate>
+
+    <item>
+      <title>New Volkswagen Virtus: 8-Speed Auto, ADAS, Variants</title>
+      <link>https://flamingpiston.com/news-volkswagen-virtus-facelift-2026.html</link>
+      <guid>https://flamingpiston.com/news-volkswagen-virtus-facelift-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 11:00:00 GMT</pubDate>
+    <description>The facelifted Volkswagen Virtus gets an 8-speed automatic, ADAS and rear seat massage. See what each trim gets and whether to book now.</description>
+    </item>
 
     <item>
       <title>Mahindra XEV 9e Stiluxe Launched at ₹22.75 Lakh: Which to Buy</title>
@@ -157,14 +165,6 @@
       <guid>https://flamingpiston.com/guides/5-star-bharat-ncap-cars-under-10-lakh/</guid>
       <pubDate>Wed, 18 Nov 2026 08:00:00 GMT</pubDate>
     <description>Every car starting under ₹10 lakh with a 5-star Bharat NCAP rating, sorted by price, with adult and child scores and which variants each rating covers.</description>
-    </item>
-
-    <item>
-      <title>EV Battery Rental (BaaS) vs Buying: Break-Even Maths</title>
-      <link>https://flamingpiston.com/guides/baas-vs-buying-ev-battery-break-even/</link>
-      <guid>https://flamingpiston.com/guides/baas-vs-buying-ev-battery-break-even/</guid>
-      <pubDate>Wed, 18 Nov 2026 07:30:00 GMT</pubDate>
-    <description>BaaS cuts an EV&amp;#x27;s upfront price but charges per km. The break-even formula, worked examples for five EVs, and the terms to check before you sign.</description>
     </item>
   </channel>
 </rss>

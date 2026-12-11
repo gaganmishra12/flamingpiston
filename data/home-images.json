@@ -1089,6 +1089,34 @@
   "bg": "#824d37",
   "sig": "e1a2ed4c09"
  },
+ "news-volkswagen-virtus-facelift-2026.html#story": {
+  "file": "images/home/news-volkswagen-virtus-facelift-2026-story-16x9.webp",
+  "w": 1200,
+  "h": 676,
+  "bg": "#625d4c",
+  "sig": "b6237ee0fd"
+ },
+ "news-volkswagen-virtus-facelift-2026.html#thumb@16x10": {
+  "file": "images/home/news-volkswagen-virtus-facelift-2026-thumb-16x10.webp",
+  "w": 560,
+  "h": 350,
+  "bg": "#625d4c",
+  "sig": "b07804ab90"
+ },
+ "news-volkswagen-virtus-facelift-2026.html#thumb@16x9": {
+  "file": "images/home/news-volkswagen-virtus-facelift-2026-thumb-16x9.webp",
+  "w": 560,
+  "h": 315,
+  "bg": "#625d4c",
+  "sig": "b47cb1c17c"
+ },
+ "news-volkswagen-virtus-facelift-2026.html#thumb@2x1": {
+  "file": "images/home/news-volkswagen-virtus-facelift-2026-thumb-2x1.webp",
+  "w": 560,
+  "h": 280,
+  "bg": "#625e4d",
+  "sig": "9415106acb"
+ },
  "news-yangwang-altior-reveal.html#story": {
   "file": "images/home/news-yangwang-altior-reveal-story-16x9.webp",
   "w": 1200,

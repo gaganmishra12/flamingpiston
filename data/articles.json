@@ -54,6 +54,7 @@
     "news-toyota-glanza-facelift-2026.html": {"id": "news-toyota-glanza-facelift-2026", "priority": 2, "status": "published"},
     "news-toyota-innova-hycross-facelift-teaser.html": {"id": "news-toyota-innova-hycross-facelift-teaser", "priority": 3, "status": "published", "cardImage": "tile"},
     "news-us-car-prices-aug2026.html": {"id": "news-us-car-prices-aug2026", "priority": 3, "status": "published", "cardImage": "tile"},
+    "news-volkswagen-virtus-facelift-2026.html": {"id": "news-volkswagen-virtus-facelift-2026", "priority": 3, "status": "published"},
     "news-volvo-ex90-india.html": {"id": "news-volvo-ex90-india", "priority": 3, "status": "published", "cardImage": "tile"},
     "news-yangwang-altior-reveal.html": {"id": "news-yangwang-altior-reveal", "priority": 2, "status": "published"},
     "reviews/2026-brezza-vs-fronx/": {"id": "2026-brezza-vs-fronx", "priority": 3, "status": "published"},

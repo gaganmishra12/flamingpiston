@@ -62,6 +62,9 @@
 
   "images": {
     "_about": "Per article: 'hero' (exact 16:10 'box' for the lead story) and 'thumb' ('subject' = the car's bounding box; scripts/make-home-images.py frames it at every slot ratio: 16:10, 2:1 and 16:9, plus a large 16:9 'story' crop for the Latest Stories lead). Optional 'area' keeps baked-in headlines out; 'erase' paints headline text off a plain studio wall. Optional 'tall' (Latest Reviews only): a squarish photo with the whole car and space around it, plus 'subject', 'alt' and 'credit'; cut at 6:7 so it fills the card height on desktop.",
+    "news-volkswagen-virtus-facelift-2026.html": {
+      "thumb": { "src": "images/news-volkswagen-virtus-facelift-2026-photo.jpg", "subject": [0.06, 0.24, 0.985, 0.87], "alt": "Blue Volkswagen Virtus facelift driving on a tree-lined road" }
+    },
     "news-mahindra-xev-9e-stiluxe-launch-price.html": { "thumb": { "src": "images/banners/news-mahindra-xev-9e-stiluxe-launch-price.jpg", "subject": [0.488, 0.303, 0.971, 0.849], "alt": "Red Mahindra XEV 9e Stiluxe on a wet rooftop at night with a city skyline behind" } },
     "news-jsw-combat-launch-price.html": { "thumb": { "src": "images/news-jsw-combat-launch-price.jpg", "subject": [0.38, 0.25, 0.98, 0.8], "alt": "Olive-green JSW Combat SUV on a wet mountain road at dusk" } },
     "comparisons/honda-alpha-vs-tata-sierra-ev-vs-mahindra-be-6/": { "thumb": { "src": "images/honda-alpha-vs-tata-sierra-ev-vs-mahindra-be-6-hero.jpg", "subject": [0.02, 0.28, 0.99, 0.8], "alt": "Honda Alpha, Tata Sierra EV and Mahindra BE 6 (AI illustration)" } },
