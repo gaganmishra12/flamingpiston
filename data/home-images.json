@@ -266,6 +266,35 @@
   "bg": "#0a1d25",
   "sig": "20970b60cc"
  },
+ "comparisons/maruti-brezza-petrol-vs-turbo-vs-cng/#story": {
+  "file": "images/home/comparisons-maruti-brezza-petrol-vs-turbo-vs-cng-story-16x9.webp",
+  "w": 1200,
+  "h": 675,
+  "bg": "#6d6059",
+  "sig": "9223769cee"
+ },
+ "comparisons/maruti-brezza-petrol-vs-turbo-vs-cng/#thumb@16x10": {
+  "file": "images/home/comparisons-maruti-brezza-petrol-vs-turbo-vs-cng-thumb-16x10.webp",
+  "w": 560,
+  "h": 315,
+  "bg": "#6d6059",
+  "sig": "05203c59c5",
+  "contain": true
+ },
+ "comparisons/maruti-brezza-petrol-vs-turbo-vs-cng/#thumb@16x9": {
+  "file": "images/home/comparisons-maruti-brezza-petrol-vs-turbo-vs-cng-thumb-16x9.webp",
+  "w": 560,
+  "h": 315,
+  "bg": "#6d6059",
+  "sig": "8a56b57670"
+ },
+ "comparisons/maruti-brezza-petrol-vs-turbo-vs-cng/#thumb@2x1": {
+  "file": "images/home/comparisons-maruti-brezza-petrol-vs-turbo-vs-cng-thumb-2x1.webp",
+  "w": 560,
+  "h": 280,
+  "bg": "#726760",
+  "sig": "32fe081854"
+ },
  "comparisons/tata-sierra-ev-vs-mahindra-be-6/#story": {
   "file": "images/home/comparisons-tata-sierra-ev-vs-mahindra-be-6-story-16x9.webp",
   "w": 1200,
@@ -1094,28 +1123,28 @@
   "w": 1200,
   "h": 676,
   "bg": "#625d4c",
-  "sig": "b6237ee0fd"
+  "sig": "886a9266c6"
  },
  "news-volkswagen-virtus-facelift-2026.html#thumb@16x10": {
   "file": "images/home/news-volkswagen-virtus-facelift-2026-thumb-16x10.webp",
   "w": 560,
   "h": 350,
   "bg": "#625d4c",
-  "sig": "b07804ab90"
+  "sig": "0eb1c5e895"
  },
  "news-volkswagen-virtus-facelift-2026.html#thumb@16x9": {
   "file": "images/home/news-volkswagen-virtus-facelift-2026-thumb-16x9.webp",
   "w": 560,
   "h": 315,
   "bg": "#625d4c",
-  "sig": "b47cb1c17c"
+  "sig": "e2857ac047"
  },
  "news-volkswagen-virtus-facelift-2026.html#thumb@2x1": {
   "file": "images/home/news-volkswagen-virtus-facelift-2026-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#625e4d",
-  "sig": "9415106acb"
+  "sig": "10743185ae"
  },
  "news-yangwang-altior-reveal.html#story": {
   "file": "images/home/news-yangwang-altior-reveal-story-16x9.webp",

@@ -166,6 +166,9 @@
     "guides/baas-vs-buying-ev-battery-break-even/": {
       "thumb": { "src": "images/baas-vs-buying-ev-guide-hero-photo.jpg", "subject": [0.31, 0.29, 0.91, 0.87] }
     },
+    "comparisons/maruti-brezza-petrol-vs-turbo-vs-cng/": {
+      "thumb": {"src": "images/maruti-brezza-petrol-vs-turbo-vs-cng-hero.jpg", "subject": [0.0, 0.17, 1.0, 0.79], "alt": "Maruti Brezza turbo, petrol and CNG side by side"}
+    },
     "comparisons/brezza-cng-vs-xuv-3xo-cng/": {
       "thumb": {"src": "images/brezza-cng-vs-xuv-3xo-cng-hero-v2.jpg", "subject": [0.065, 0.37, 0.925, 0.77], "erase": [[0.04, 0.04, 0.96, 0.34], [0.78, 0.89, 1, 0.99]], "eraseAll": true, "fill": true}
     },
