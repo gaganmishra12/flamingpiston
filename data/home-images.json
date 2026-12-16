@@ -271,14 +271,14 @@
   "w": 1200,
   "h": 675,
   "bg": "#6d6059",
-  "sig": "9223769cee"
+  "sig": "9815aa22d2"
  },
  "comparisons/maruti-brezza-petrol-vs-turbo-vs-cng/#thumb@16x10": {
   "file": "images/home/comparisons-maruti-brezza-petrol-vs-turbo-vs-cng-thumb-16x10.webp",
   "w": 560,
   "h": 315,
   "bg": "#6d6059",
-  "sig": "05203c59c5",
+  "sig": "b3ddbc6791",
   "contain": true
  },
  "comparisons/maruti-brezza-petrol-vs-turbo-vs-cng/#thumb@16x9": {
@@ -286,14 +286,14 @@
   "w": 560,
   "h": 315,
   "bg": "#6d6059",
-  "sig": "8a56b57670"
+  "sig": "a069c98ecd"
  },
  "comparisons/maruti-brezza-petrol-vs-turbo-vs-cng/#thumb@2x1": {
   "file": "images/home/comparisons-maruti-brezza-petrol-vs-turbo-vs-cng-thumb-2x1.webp",
   "w": 560,
   "h": 280,
   "bg": "#726760",
-  "sig": "32fe081854"
+  "sig": "b916b158a3"
  },
  "comparisons/tata-sierra-ev-vs-mahindra-be-6/#story": {
   "file": "images/home/comparisons-tata-sierra-ev-vs-mahindra-be-6-story-16x9.webp",
@@ -780,6 +780,34 @@
   "h": 280,
   "bg": "#253030",
   "sig": "5dc3d36334"
+ },
+ "news-kia-sonet-2027.html#story": {
+  "file": "images/home/news-kia-sonet-2027-story-16x9.webp",
+  "w": 1054,
+  "h": 593,
+  "bg": "#796145",
+  "sig": "4f14cf367f"
+ },
+ "news-kia-sonet-2027.html#thumb@16x10": {
+  "file": "images/home/news-kia-sonet-2027-thumb-16x10.webp",
+  "w": 560,
+  "h": 350,
+  "bg": "#6f5a42",
+  "sig": "52586e458a"
+ },
+ "news-kia-sonet-2027.html#thumb@16x9": {
+  "file": "images/home/news-kia-sonet-2027-thumb-16x9.webp",
+  "w": 560,
+  "h": 315,
+  "bg": "#796145",
+  "sig": "5d1d4e36a2"
+ },
+ "news-kia-sonet-2027.html#thumb@2x1": {
+  "file": "images/home/news-kia-sonet-2027-thumb-2x1.webp",
+  "w": 560,
+  "h": 280,
+  "bg": "#826949",
+  "sig": "3077fb3113"
  },
  "news-lamborghini-temerario-spyder-explained.html#story": {
   "file": "images/home/news-lamborghini-temerario-spyder-explained-story-16x9.webp",

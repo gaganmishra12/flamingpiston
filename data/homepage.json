@@ -62,6 +62,9 @@
 
   "images": {
     "_about": "Per article: 'hero' (exact 16:10 'box' for the lead story) and 'thumb' ('subject' = the car's bounding box; scripts/make-home-images.py frames it at every slot ratio: 16:10, 2:1 and 16:9, plus a large 16:9 'story' crop for the Latest Stories lead). Optional 'area' keeps baked-in headlines out; 'erase' paints headline text off a plain studio wall. Optional 'tall' (Latest Reviews only): a squarish photo with the whole car and space around it, plus 'subject', 'alt' and 'credit'; cut at 6:7 so it fills the card height on desktop.",
+    "news-kia-sonet-2027.html": {
+      "thumb": { "src": "images/news-kia-sonet-2027.jpg", "subject": [0.4, 0.28, 0.88, 0.82], "alt": "Blue current-generation Kia Sonet on a mountain road" }
+    },
     "news-volkswagen-virtus-facelift-2026.html": {
       "thumb": { "src": "images/news-volkswagen-virtus-facelift-2026-photo.jpg", "subject": [0.06, 0.24, 0.985, 0.87], "alt": "Blue Volkswagen Virtus facelift driving on a tree-lined road" }
     },
