@@ -2,11 +2,11 @@
 
 Primary visual references for FlamingPiston: real Chromium screenshots (100% zoom, full page, reduced motion, cookies declined, images decoded).
 
-**Approved homepage: the consolidated editorial homepage, approved by Gagan on 27 Nov 2026** (editorial refinement + editorial publishing system). Screenshots taken on 27 Nov 2026 from the approved build.
+**Approved homepage: the consolidated editorial homepage, approved by Gagan on 27 Nov 2026** (editorial refinement + editorial publishing system). Screenshots retaken on 17 Dec 2026 from the live build (GitHub `main` plus the short Buying Tools tiles fix): content width 1140px, current header logo (15 Dec master // mark) and the research area with short 2x2 tool tiles, so both research columns end level on desktop.
 
 | File | Viewport |
 |---|---|
-| `home-2560x1440.jpg` | Large desktop (content capped at 1440px, centred) |
+| `home-2560x1440.jpg` | Large desktop (content capped at 1140px, centred) |
 | `home-1920x1080.jpg` | Desktop |
 | `home-1536x1024.jpg` | Laptop |
 | `home-1440x900.jpg` | Laptop |
@@ -20,6 +20,7 @@ Primary visual references for FlamingPiston: real Chromium screenshots (100% zoo
 
 | Folder | What it shows |
 |---|---|
+| `archive-2026-11-27-approved/` | The 27 Nov 2026 reference set (taken before the 1140px width change), moved here unchanged on 17 Dec 2026 |
 | `archive-2026-11-26-approved/` | The previously approved reference set (26 Nov 2026), moved here unchanged when the new homepage was approved |
 | `pre-refinement-2026-11-27/` | The homepage as live before the 27 Nov refinement (GitHub `main` 0a8ec64), at nine viewports |
 
