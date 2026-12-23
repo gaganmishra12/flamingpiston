@@ -1062,6 +1062,34 @@
   "bg": "#060606",
   "sig": "9627aa5b28"
  },
+ "news-tata-harrier-facelift-2027.html#story": {
+  "file": "images/home/news-tata-harrier-facelift-2027-story-16x9.webp",
+  "w": 702,
+  "h": 395,
+  "bg": "#947e62",
+  "sig": "09dace936b"
+ },
+ "news-tata-harrier-facelift-2027.html#thumb@16x10": {
+  "file": "images/home/news-tata-harrier-facelift-2027-thumb-16x10.webp",
+  "w": 560,
+  "h": 350,
+  "bg": "#988263",
+  "sig": "ea41070d9e"
+ },
+ "news-tata-harrier-facelift-2027.html#thumb@16x9": {
+  "file": "images/home/news-tata-harrier-facelift-2027-thumb-16x9.webp",
+  "w": 560,
+  "h": 315,
+  "bg": "#947e62",
+  "sig": "f52874750c"
+ },
+ "news-tata-harrier-facelift-2027.html#thumb@2x1": {
+  "file": "images/home/news-tata-harrier-facelift-2027-thumb-2x1.webp",
+  "w": 560,
+  "h": 280,
+  "bg": "#937f64",
+  "sig": "c8ad91af06"
+ },
  "news-tata-price-increase-december-2026.html#story": {
   "file": "images/home/news-tata-price-increase-december-2026-story-16x9.webp",
   "w": 838,

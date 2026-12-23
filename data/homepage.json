@@ -65,6 +65,9 @@
     "news-kia-sonet-2027.html": {
       "thumb": { "src": "images/news-kia-sonet-2027.jpg", "subject": [0.4, 0.28, 0.88, 0.82], "alt": "Blue current-generation Kia Sonet on a mountain road" }
     },
+    "news-tata-harrier-facelift-2027.html": {
+      "thumb": { "src": "images/news-tata-harrier-facelift-2027.jpg", "subject": [0.33, 0.29, 0.67, 0.65], "alt": "Red current Tata Harrier on a dirt road" }
+    },
     "news-volkswagen-virtus-facelift-2026.html": {
       "thumb": { "src": "images/news-volkswagen-virtus-facelift-2026-photo.jpg", "subject": [0.06, 0.24, 0.985, 0.87], "alt": "Blue Volkswagen Virtus facelift driving on a tree-lined road" }
     },
