@@ -65,6 +65,12 @@
     "news-kia-sonet-2027.html": {
       "thumb": { "src": "images/news-kia-sonet-2027.jpg", "subject": [0.4, 0.28, 0.88, 0.82], "alt": "Blue current-generation Kia Sonet on a mountain road" }
     },
+    "comparisons/hyundai-creta-vs-kia-seltos/": {
+      "thumb": { "src": "images/hyundai-creta-vs-kia-seltos-hero.jpg", "subject": [0.04, 0.3, 0.965, 0.82], "alt": "Bronze Hyundai Creta and silver Kia Seltos side by side" }
+    },
+    "news-mahindra-scorpio-n-2027-update.html": {
+      "thumb": { "src": "images/news-mahindra-scorpio-n-2027-update.jpg", "subject": [0.24, 0.43, 0.65, 0.82], "alt": "Dark blue current-generation Mahindra Scorpio N outside a modern house" }
+    },
     "news-tata-harrier-facelift-2027.html": {
       "thumb": { "src": "images/news-tata-harrier-facelift-2027.jpg", "subject": [0.33, 0.29, 0.67, 0.65], "alt": "Red current Tata Harrier on a dirt road" }
     },
